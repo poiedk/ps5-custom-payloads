@@ -99,8 +99,8 @@
       "independent_sha256": null,
       "source_commit": "3549bc1ea28c8deb17c9094d4927797ea2564f65",
       "repository_created": "2026-11-29",
-      "status": "review_no_go",
-      "enabled": false,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
       "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
       "risk_notes": [
         "Recent repository; developer provenance and full source audit pending",
@@ -112,7 +112,8 @@
         "Independent SHA-256 on exact release bytes",
         "Review pinned source and dependencies",
         "Confirm firmware compatibility and CI"
-      ]
+      ],
+      "review_note": "Owner explicitly requested catalog activation 2026-12-02; independent binary hash, security and hardware validation remain pending. Catalog listing only, no automatic execution authorized."
     },
     {
       "id": "ps5-mvfg-base",
@@ -125,8 +126,8 @@
       "independent_sha256": null,
       "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
       "repository_created": "2026-11-29",
-      "status": "review_no_go",
-      "enabled": false,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
       "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
       "risk_notes": [
         "Recent repository; developer provenance and full source audit pending",
@@ -138,7 +139,8 @@
         "Independent SHA-256 on exact release bytes",
         "Review pinned source and dependencies",
         "Confirm firmware compatibility and CI"
-      ]
+      ],
+      "review_note": "Owner explicitly requested catalog activation 2026-12-02; independent binary hash, security and hardware validation remain pending. Catalog listing only, no automatic execution authorized."
     },
     {
       "id": "ps5-mvfg-auto-baseps5",
@@ -151,8 +153,8 @@
       "independent_sha256": null,
       "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
       "repository_created": "2026-11-29",
-      "status": "review_no_go",
-      "enabled": false,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
       "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
       "risk_notes": [
         "Recent repository; source and developer provenance audit pending",
@@ -163,7 +165,8 @@
         "Independent SHA-256 on exact release bytes",
         "Review pinned source and dependencies",
         "Confirm firmware compatibility and CI"
-      ]
+      ],
+      "review_note": "Owner explicitly requested catalog activation 2026-12-02; independent binary hash, security and hardware validation remain pending. Catalog listing only, no automatic execution authorized."
     },
     {
       "id": "ps5-mvfg-auto-mvfg120",
@@ -176,8 +179,8 @@
       "independent_sha256": null,
       "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
       "repository_created": "2026-11-29",
-      "status": "review_no_go",
-      "enabled": false,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
       "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
       "risk_notes": [
         "Recent repository; source and developer provenance audit pending",
@@ -188,7 +191,8 @@
         "Independent SHA-256 on exact release bytes",
         "Review pinned source and dependencies",
         "Confirm firmware compatibility and CI"
-      ]
+      ],
+      "review_note": "Owner explicitly requested catalog activation 2026-12-02; independent binary hash, security and hardware validation remain pending. Catalog listing only, no automatic execution authorized."
     },
     {
       "id": "ps5-mvfg-fwprobe",
@@ -201,8 +205,8 @@
       "independent_sha256": null,
       "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
       "repository_created": "2026-11-29",
-      "status": "review_no_go",
-      "enabled": false,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
       "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
       "risk_notes": [
         "Recent repository; source and developer provenance audit pending",
@@ -213,7 +217,8 @@
         "Independent SHA-256 on exact release bytes",
         "Review pinned source and dependencies",
         "Confirm firmware compatibility and CI"
-      ]
+      ],
+      "review_note": "Owner explicitly requested catalog activation 2026-12-02; independent binary hash, security and hardware validation remain pending. Catalog listing only, no automatic execution authorized."
     },
     {
       "id": "ps5-mvfg-lsfg60",
@@ -226,8 +231,8 @@
       "independent_sha256": null,
       "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
       "repository_created": "2026-11-29",
-      "status": "review_no_go",
-      "enabled": false,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
       "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
       "risk_notes": [
         "Recent repository; source and developer provenance audit pending",
@@ -238,7 +243,8 @@
         "Independent SHA-256 on exact release bytes",
         "Review pinned source and dependencies",
         "Confirm firmware compatibility and CI"
-      ]
+      ],
+      "review_note": "Owner explicitly requested catalog activation 2026-12-02; independent binary hash, security and hardware validation remain pending. Catalog listing only, no automatic execution authorized."
     },
     {
       "id": "ps5-mvfg-mvfg120",
@@ -251,8 +257,8 @@
       "independent_sha256": null,
       "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
       "repository_created": "2026-11-29",
-      "status": "review_no_go",
-      "enabled": false,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
       "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
       "risk_notes": [
         "Recent repository; source and developer provenance audit pending",
@@ -263,7 +269,8 @@
         "Independent SHA-256 on exact release bytes",
         "Review pinned source and dependencies",
         "Confirm firmware compatibility and CI"
-      ]
+      ],
+      "review_note": "Owner explicitly requested catalog activation 2026-12-02; independent binary hash, security and hardware validation remain pending. Catalog listing only, no automatic execution authorized."
     }
   ]
 }
