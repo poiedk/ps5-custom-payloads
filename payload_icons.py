@@ -1,6 +1,6 @@
 import base64, hashlib, io, json, os, re, urllib.request
 from urllib.parse import quote
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 from PIL import Image, ImageDraw, ImageFont
 Image.MAX_IMAGE_PIXELS = 16000000
 LIMIT = 3*1024*1024
@@ -51,6 +51,10 @@ def official(s):
     raise ValueError('no eligible upstream logo')
 
 def custom(s):
+    path=Path(__file__).resolve().parent/'custom_icons'/(s['id']+'.png')
+    if path.is_file():
+        with Image.open(path) as im:
+            return im.convert('RGBA')
     palette=['#155E75','#4338CA','#9D174D','#166534','#92400E','#374151','#6D28D9','#075985']
     digest=hashlib.sha256(s['id'].encode()).digest()
     im=Image.new('RGBA',(128,128),(0,0,0,0))
