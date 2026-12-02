@@ -69,5 +69,54 @@
     "name": "AnyPad",
     "pattern": "AnyPad-PS5(?:-v?[0-9.]+(?:-beta[0-9.]*)?)?\\.elf",
     "prerelease": true
+  },
+  {
+    "id": "lpz-framegen",
+    "repo": "Lilpez/LPZ-Framegen",
+    "name": "LPZ Framegen",
+    "pattern": "^lpz_framegen\\.elf$",
+    "prerelease": false
+  },
+  {
+    "id": "ps5-mvfg-base",
+    "repo": "Swordpdf/ps5-mvfg",
+    "name": "PS5 MVFG Base PS5",
+    "pattern": "^baseps5\\.elf$",
+    "prerelease": false
+  },
+  {
+    "id": "ps5-mvfg-auto-baseps5",
+    "repo": "Swordpdf/ps5-mvfg",
+    "name": "PS5 MVFG Auto Base PS5",
+    "pattern": "^auto-baseps5\\.elf$",
+    "prerelease": false
+  },
+  {
+    "id": "ps5-mvfg-auto-mvfg120",
+    "repo": "Swordpdf/ps5-mvfg",
+    "name": "PS5 MVFG Auto PS5 Pro",
+    "pattern": "^auto-mvfg120\\.elf$",
+    "prerelease": false
+  },
+  {
+    "id": "ps5-mvfg-fwprobe",
+    "repo": "Swordpdf/ps5-mvfg",
+    "name": "PS5 MVFG FWProbe",
+    "pattern": "^fwprobe\\.elf$",
+    "prerelease": false
+  },
+  {
+    "id": "ps5-mvfg-lsfg60",
+    "repo": "Swordpdf/ps5-mvfg",
+    "name": "PS5 MVFG LSFG60 PS5 Pro",
+    "pattern": "^lsfg60\\.elf$",
+    "prerelease": false
+  },
+  {
+    "id": "ps5-mvfg-mvfg120",
+    "repo": "Swordpdf/ps5-mvfg",
+    "name": "PS5 MVFG 120 PS5 Pro",
+    "pattern": "^mvfg120\\.elf$",
+    "prerelease": false
   }
 ]
