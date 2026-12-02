@@ -87,6 +87,183 @@
           "note": "Integrity match does not establish safety, reproducibility, or console compatibility"
         }
       }
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "repository": "https://github.com/Lilpez/LPZ-Framegen",
+      "release": "https://github.com/Lilpez/LPZ-Framegen/releases/tag/v1.3",
+      "asset": "lpz_framegen.elf",
+      "asset_pattern": "^lpz_framegen\\.elf$",
+      "upstream_sha256": "43165f44a87a338b3bfa91a0f3d3d291d92a2094372091a9e890f76b0eaab985",
+      "independent_sha256": null,
+      "source_commit": "3549bc1ea28c8deb17c9094d4927797ea2564f65",
+      "repository_created": "2026-11-29",
+      "status": "review_no_go",
+      "enabled": false,
+      "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
+      "risk_notes": [
+        "Recent repository; developer provenance and full source audit pending",
+        "Game memory modification; do not combine competing frame generation tools",
+        "No independent binary hash or catalog promotion CI",
+        "Upstream release includes resident launcher; no automatic console execution authorized"
+      ],
+      "required_before_promotion": [
+        "Independent SHA-256 on exact release bytes",
+        "Review pinned source and dependencies",
+        "Confirm firmware compatibility and CI"
+      ]
+    },
+    {
+      "id": "ps5-mvfg-base",
+      "name": "PS5 MVFG (Base PS5)",
+      "repository": "https://github.com/Swordpdf/ps5-mvfg",
+      "release": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.7",
+      "asset": "baseps5.elf",
+      "asset_pattern": "^baseps5\\.elf$",
+      "upstream_sha256": "666326071b8541572e8885cc06772ab34d00a77b1622d3d88ac2bb59145b27bd",
+      "independent_sha256": null,
+      "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
+      "repository_created": "2026-11-29",
+      "status": "review_no_go",
+      "enabled": false,
+      "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
+      "risk_notes": [
+        "Recent repository; developer provenance and full source audit pending",
+        "Game memory modification; do not combine competing frame generation tools",
+        "No independent binary hash or catalog promotion CI",
+        "Single-launch asset selected instead of resident auto launcher; requires user-owned Lossless.dll"
+      ],
+      "required_before_promotion": [
+        "Independent SHA-256 on exact release bytes",
+        "Review pinned source and dependencies",
+        "Confirm firmware compatibility and CI"
+      ]
+    },
+    {
+      "id": "ps5-mvfg-auto-baseps5",
+      "name": "PS5 MVFG — auto-baseps5",
+      "repository": "https://github.com/Swordpdf/ps5-mvfg",
+      "release": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.7",
+      "asset": "auto-baseps5.elf",
+      "asset_pattern": "^auto-baseps5\\.elf$",
+      "upstream_sha256": "1c899dbab2fe525d15b5d98bbb2ca6e1769c480b2cc2e320a4c9db4f4dca8cfd",
+      "independent_sha256": null,
+      "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
+      "repository_created": "2026-11-29",
+      "status": "review_no_go",
+      "enabled": false,
+      "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
+      "risk_notes": [
+        "Recent repository; source and developer provenance audit pending",
+        "Independent binary hash and promotion CI pending",
+        "Resident auto-launcher; excluded from active catalog pending explicit boot-chain review"
+      ],
+      "required_before_promotion": [
+        "Independent SHA-256 on exact release bytes",
+        "Review pinned source and dependencies",
+        "Confirm firmware compatibility and CI"
+      ]
+    },
+    {
+      "id": "ps5-mvfg-auto-mvfg120",
+      "name": "PS5 MVFG — auto-mvfg120",
+      "repository": "https://github.com/Swordpdf/ps5-mvfg",
+      "release": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.7",
+      "asset": "auto-mvfg120.elf",
+      "asset_pattern": "^auto-mvfg120\\.elf$",
+      "upstream_sha256": "bd570cf552a4b38d28527575b766c6201cb324bea1c487cb0c6dccc7492fdc60",
+      "independent_sha256": null,
+      "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
+      "repository_created": "2026-11-29",
+      "status": "review_no_go",
+      "enabled": false,
+      "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
+      "risk_notes": [
+        "Recent repository; source and developer provenance audit pending",
+        "Independent binary hash and promotion CI pending",
+        "Resident auto-launcher; excluded from active catalog pending explicit boot-chain review"
+      ],
+      "required_before_promotion": [
+        "Independent SHA-256 on exact release bytes",
+        "Review pinned source and dependencies",
+        "Confirm firmware compatibility and CI"
+      ]
+    },
+    {
+      "id": "ps5-mvfg-fwprobe",
+      "name": "PS5 MVFG — fwprobe",
+      "repository": "https://github.com/Swordpdf/ps5-mvfg",
+      "release": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.7",
+      "asset": "fwprobe.elf",
+      "asset_pattern": "^fwprobe\\.elf$",
+      "upstream_sha256": "85c406fb8b23eaa2d4e5b600c9e950a5f6b36fc2f541cc7d7d30fc2a588ff55e",
+      "independent_sha256": null,
+      "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
+      "repository_created": "2026-11-29",
+      "status": "review_no_go",
+      "enabled": false,
+      "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
+      "risk_notes": [
+        "Recent repository; source and developer provenance audit pending",
+        "Independent binary hash and promotion CI pending",
+        "Diagnostics only; firmware validation pending"
+      ],
+      "required_before_promotion": [
+        "Independent SHA-256 on exact release bytes",
+        "Review pinned source and dependencies",
+        "Confirm firmware compatibility and CI"
+      ]
+    },
+    {
+      "id": "ps5-mvfg-lsfg60",
+      "name": "PS5 MVFG — lsfg60",
+      "repository": "https://github.com/Swordpdf/ps5-mvfg",
+      "release": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.7",
+      "asset": "lsfg60.elf",
+      "asset_pattern": "^lsfg60\\.elf$",
+      "upstream_sha256": "3c2458570c12c5ec81c38aa9603f4595dbad4c2f0bdbf420f219897f63f94ed7",
+      "independent_sha256": null,
+      "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
+      "repository_created": "2026-11-29",
+      "status": "review_no_go",
+      "enabled": false,
+      "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
+      "risk_notes": [
+        "Recent repository; source and developer provenance audit pending",
+        "Independent binary hash and promotion CI pending",
+        "Console-specific variant; do not run on incompatible hardware or alongside competing frame generation tools"
+      ],
+      "required_before_promotion": [
+        "Independent SHA-256 on exact release bytes",
+        "Review pinned source and dependencies",
+        "Confirm firmware compatibility and CI"
+      ]
+    },
+    {
+      "id": "ps5-mvfg-mvfg120",
+      "name": "PS5 MVFG — mvfg120",
+      "repository": "https://github.com/Swordpdf/ps5-mvfg",
+      "release": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.7",
+      "asset": "mvfg120.elf",
+      "asset_pattern": "^mvfg120\\.elf$",
+      "upstream_sha256": "b3a63b653aa5aa5c81d90ef2ddc2a795f19066b2231ffc9ec07e6c929d5aa33d",
+      "independent_sha256": null,
+      "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
+      "repository_created": "2026-11-29",
+      "status": "review_no_go",
+      "enabled": false,
+      "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
+      "risk_notes": [
+        "Recent repository; source and developer provenance audit pending",
+        "Independent binary hash and promotion CI pending",
+        "Console-specific variant; do not run on incompatible hardware or alongside competing frame generation tools"
+      ],
+      "required_before_promotion": [
+        "Independent SHA-256 on exact release bytes",
+        "Review pinned source and dependencies",
+        "Confirm firmware compatibility and CI"
+      ]
     }
   ]
 }
