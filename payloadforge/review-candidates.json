@@ -87,6 +87,58 @@
           "note": "Integrity match does not establish safety, reproducibility, or console compatibility"
         }
       }
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "repository": "https://github.com/Lilpez/LPZ-Framegen",
+      "release": "https://github.com/Lilpez/LPZ-Framegen/releases/tag/v1.3",
+      "asset": "lpz_framegen.elf",
+      "asset_pattern": "^lpz_framegen\\.elf$",
+      "upstream_sha256": "43165f44a87a338b3bfa91a0f3d3d291d92a2094372091a9e890f76b0eaab985",
+      "independent_sha256": null,
+      "source_commit": "3549bc1ea28c8deb17c9094d4927797ea2564f65",
+      "repository_created": "2026-11-29",
+      "status": "review_no_go",
+      "enabled": false,
+      "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
+      "risk_notes": [
+        "Recent repository; developer provenance and full source audit pending",
+        "Game memory modification; do not combine competing frame generation tools",
+        "No independent binary hash or catalog promotion CI",
+        "Upstream release includes resident launcher; no automatic console execution authorized"
+      ],
+      "required_before_promotion": [
+        "Independent SHA-256 on exact release bytes",
+        "Review pinned source and dependencies",
+        "Confirm firmware compatibility and CI"
+      ]
+    },
+    {
+      "id": "ps5-mvfg-base",
+      "name": "PS5 MVFG (Base PS5)",
+      "repository": "https://github.com/Swordpdf/ps5-mvfg",
+      "release": "https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.7",
+      "asset": "baseps5.elf",
+      "asset_pattern": "^baseps5\\.elf$",
+      "upstream_sha256": "666326071b8541572e8885cc06772ab34d00a77b1622d3d88ac2bb59145b27bd",
+      "independent_sha256": null,
+      "source_commit": "13e2a7faa444cabef6ad0848c4007f4278076a01",
+      "repository_created": "2026-11-29",
+      "status": "review_no_go",
+      "enabled": false,
+      "firmware": "Base PS5 13.00 and 13.60 release-specific validation pending",
+      "risk_notes": [
+        "Recent repository; developer provenance and full source audit pending",
+        "Game memory modification; do not combine competing frame generation tools",
+        "No independent binary hash or catalog promotion CI",
+        "Single-launch asset selected instead of resident auto launcher; requires user-owned Lossless.dll"
+      ],
+      "required_before_promotion": [
+        "Independent SHA-256 on exact release bytes",
+        "Review pinned source and dependencies",
+        "Confirm firmware compatibility and CI"
+      ]
     }
   ]
 }
