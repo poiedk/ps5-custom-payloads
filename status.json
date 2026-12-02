@@ -35,6 +35,34 @@
     "anypad": {
       "type": "upstream",
       "url": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/raw/branch/main/assets/logo.png"
+    },
+    "lpz-framegen": {
+      "type": "custom",
+      "reason": "no eligible upstream logo"
+    },
+    "ps5-mvfg-base": {
+      "type": "custom",
+      "reason": "no eligible upstream logo"
+    },
+    "ps5-mvfg-auto-baseps5": {
+      "type": "custom",
+      "reason": "no eligible upstream logo"
+    },
+    "ps5-mvfg-auto-mvfg120": {
+      "type": "custom",
+      "reason": "no eligible upstream logo"
+    },
+    "ps5-mvfg-fwprobe": {
+      "type": "custom",
+      "reason": "no eligible upstream logo"
+    },
+    "ps5-mvfg-lsfg60": {
+      "type": "custom",
+      "reason": "no eligible upstream logo"
+    },
+    "ps5-mvfg-mvfg120": {
+      "type": "custom",
+      "reason": "no eligible upstream logo"
     }
   }
 }
