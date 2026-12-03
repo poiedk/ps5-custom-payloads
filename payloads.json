@@ -10,7 +10,7 @@
     "category": "Utilities & Tools",
     "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
     "source": "https://github.com/quer3q/kraken-mount/releases",
-    "description": "Verify firmware compatibility before use.",
+    "description": "[READ FIRST] Mounting tool: check supported game/container formats, firmware and upstream usage instructions before launch. https://github.com/poiedk/ps5-custom-payloads/blob/main/docs/SETUP.md#kraken-mount",
     "icon_key": "d74089e0337bb63ace1bb1885260ce2a01ba5479e84b7c678e8c80ce5ddb2baf"
   },
   {
@@ -24,7 +24,7 @@
     "category": "Utilities & Tools",
     "checksum": "2c295b9404acd6a7a8ad7e45c9794d461720f4cd8d33a0982618b94660fa25e8",
     "source": "https://github.com/fthdgn-gh/Alembic/releases",
-    "description": "Verify firmware compatibility before use.",
+    "description": "[READ FIRST] Verify supported formats, storage space and upstream setup instructions before use. https://github.com/poiedk/ps5-custom-payloads/blob/main/docs/SETUP.md#alembic-engine",
     "icon_key": "6d2b2f1f9e59077ac9a3f53973bfff83634b2e8fa8016baca3b80d301752391a"
   },
   {
@@ -122,7 +122,7 @@
     "category": "Utilities & Tools",
     "checksum": "7d9d2e454d90d6eb76488b67c1369942edaff8e829d6737ef3fbf8db7bb74ae5",
     "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
-    "description": "Verify firmware compatibility before use.",
+    "description": "[SETUP / READ FIRST] Frame-generation payload. Review upstream instructions, game compatibility and patch requirements before launching: https://github.com/poiedk/ps5-custom-payloads/blob/main/docs/SETUP.md#lpz-framegen",
     "icon_key": "5d9f030f758f481fad364784022c64da1a05207fcf670c3ecf31c00c3c0d6735"
   },
   {
@@ -136,7 +136,7 @@
     "category": "Utilities & Tools",
     "checksum": "ef8ab11672fcea4b09a0cbfb22f6415a7c56b5f522b68cb0687a2b2609487796",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-    "description": "Verify firmware compatibility before use.",
+    "description": "[SETUP / READ FIRST] BASE PS5 ONLY. Check game-specific XML patches, firmware and required files before launching: https://github.com/poiedk/ps5-custom-payloads/blob/main/docs/SETUP.md#ps5-mvfg",
     "icon_key": "e324bcb625fccdbd8c28aaf33569c82730168c72e88823dc279885bc4c5c2402"
   },
   {
@@ -150,7 +150,7 @@
     "category": "Utilities & Tools",
     "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-    "description": "Verify firmware compatibility before use.",
+    "description": "[SETUP / READ FIRST] BASE PS5 ONLY. Auto variant; check patches and remove incompatible configs before launching: https://github.com/poiedk/ps5-custom-payloads/blob/main/docs/SETUP.md#ps5-mvfg",
     "icon_key": "b0e145c1500bfb500416b288e9b47e60aa62bb160242b4d06b0da8d91caa84e1"
   },
   {
@@ -164,7 +164,7 @@
     "category": "Utilities & Tools",
     "checksum": "0e11382f54fe54ef715c71aff9113c8cc4cc601d9c8a5240fa45304d3ce5933f",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-    "description": "Verify firmware compatibility before use.",
+    "description": "[SETUP / READ FIRST] PS5 PRO variant; NOT for base PS5. Check upstream prerequisites: https://github.com/poiedk/ps5-custom-payloads/blob/main/docs/SETUP.md#ps5-mvfg",
     "icon_key": "ce2d9e1bad13e959c9deb6c6fc583591ccf6061aa7c8feca8e87f6b87b52ae6a"
   },
   {
@@ -178,7 +178,7 @@
     "category": "Utilities & Tools",
     "checksum": "72b5fb404e595b0f25fc13c9524ce17d6279023970b9fc03459914dbaa969aef",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-    "description": "Verify firmware compatibility before use.",
+    "description": "[INFO] Firmware probe utility, not a frame-generation launcher. See https://github.com/poiedk/ps5-custom-payloads/blob/main/docs/SETUP.md#ps5-mvfg",
     "icon_key": "539115b16d211dcbb1dbe73fd90e92a14a828fb968a640b950270e8f8828c305"
   },
   {
@@ -192,7 +192,7 @@
     "category": "Utilities & Tools",
     "checksum": "2e52a653672dc01b46bdb2a669976b63142bced641b30028666a25a9d1dedcc3",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-    "description": "Verify firmware compatibility before use.",
+    "description": "[SETUP / READ FIRST] PS5 PRO variant; NOT for base PS5. Check upstream prerequisites: https://github.com/poiedk/ps5-custom-payloads/blob/main/docs/SETUP.md#ps5-mvfg",
     "icon_key": "532dd012583096e4acfa39ee0e23104455b4dc7677f9d5813495f896e221e7b5"
   },
   {
@@ -206,7 +206,7 @@
     "category": "Utilities & Tools",
     "checksum": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-    "description": "Verify firmware compatibility before use.",
+    "description": "[SETUP / READ FIRST] PS5 PRO variant; NOT for base PS5. Check upstream prerequisites: https://github.com/poiedk/ps5-custom-payloads/blob/main/docs/SETUP.md#ps5-mvfg",
     "icon_key": "d11de27d2c8112467a6673af6c0fe978341278ae78213246af47f17fa9b71e74"
   }
 ]
