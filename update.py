@@ -1,4 +1,4 @@
-import json, os, re, urllib.request, pathlib, sys
+import json, os, re, urllib.request, pathlib, sys, hashlib
 from payload_icons import build_icons
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT / 'payloads_v2.json'
@@ -27,7 +27,27 @@ def codeberg_digest(s,r,a):
             if m and ((not m[2] and side['name'].lower()==a['name'].lower()+'.sha256') or m[2]==a['name']):
                 return 'sha256:'+m[1]
     return ''
+def asset_digest(asset, url):
+    digest = asset.get('digest') or ''
+    if re.fullmatch(r'sha256:[a-fA-F0-9]{64}', digest):
+        return digest
+    h = hashlib.sha256()
+    total = 0
+    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent':'dk-custom-catalog'}), timeout=60) as response:
+        while True:
+            chunk = response.read(1024 * 1024)
+            if not chunk:
+                break
+            total += len(chunk)
+            if total > 100 * 1024 * 1024:
+                raise ValueError('asset exceeds 100 MiB')
+            h.update(chunk)
+    if not total:
+        raise ValueError('empty release asset')
+    return 'sha256:' + h.hexdigest()
+
 def select(s, releases):
+    releases = sorted(releases, key=lambda r: r.get('published_at') or r.get('created_at') or '', reverse=True)
     for r in releases:
         if r['draft'] or (r['prerelease'] and not s.get('prerelease')):
             continue
@@ -37,13 +57,11 @@ def select(s, releases):
         if not assets:
             continue
         a=assets[0]
-        digest=a.get('digest') or (codeberg_digest(s,r,a) if s.get('provider')=='codeberg' else '')
-        if not re.fullmatch(r'sha256:[a-fA-F0-9]{64}',digest):
-            raise ValueError('missing upstream SHA-256 digest')
         url=a['browser_download_url']
         host='https://codeberg.org/' if s.get('provider')=='codeberg' else 'https://github.com/'
         if not url.lower().startswith((host+s['repo']+'/releases/download/').lower()):
             raise ValueError('unexpected download URL')
+        digest = (codeberg_digest(s,r,a) or asset_digest(a,url)) if s.get('provider')=='codeberg' else asset_digest(a,url)
         return dict(id=s['id'],name=s['name'],filename=s['id']+'.elf',url=url,source_direct=url,version=r['tag_name'],last_update=r['published_at'][:10],category='Utilities & Tools',checksum=digest[7:].lower(),source=host+s['repo']+'/releases',description=('MANUAL LAUNCH ONLY. Bundles kstuff-lite and ShadowMountPlus; may conflict with an existing jailbreak payload chain. Verify PS5 firmware 13.60 and active services before running.' if s['id']=='titan-core' else 'Verify firmware compatibility before use.'))
     raise ValueError('no matching release asset')
 def write(path,data):
