@@ -51,19 +51,38 @@ def official(s):
     raise ValueError('no eligible upstream logo')
 
 def custom(s):
-    path=Path(__file__).resolve().parent/'custom_icons'/(s['id']+'.png')
-    if path.is_file():
-        with Image.open(path) as im:
-            return im.convert('RGBA')
-    # Shared DK fallback for payloads without an official or dedicated custom icon.
+    # All custom artwork is drawn at build time; no custom PNG assets are read.
+    ident=s['id']
+    variants={
+        'lpz-framegen':('LPZ','FRAMEGEN','#16C8EF'),
+        'ps5-mvfg-auto-baseps5':('AUTO','BASE PS5','#22D3EE'),
+        'ps5-mvfg-auto-mvfg120':('AUTO','MVFG 120','#A78BFA'),
+        'ps5-mvfg-base':('MVFG','BASE','#22D3EE'),
+        'ps5-mvfg-fwprobe':('FW','PROBE','#FBBF24'),
+        'ps5-mvfg-lsfg60':('LSFG','60 FPS','#34D399'),
+        'ps5-mvfg-mvfg120':('MVFG','120 FPS','#A78BFA'),
+    }
     im=Image.new('RGBA',(128,128),(0,0,0,0))
     d=ImageDraw.Draw(im)
     d.rounded_rectangle((3,3,124,124),radius=26,fill='#15213D',outline='#22D3EE',width=3)
     d.rounded_rectangle((12,12,115,115),radius=19,outline='#52658D',width=2)
-    try: font=ImageFont.truetype('DejaVuSans-Bold.ttf',38)
-    except OSError: font=ImageFont.load_default(size=38)
-    d.text((64,58),'DK',font=font,anchor='mm',fill='#FFFFFF')
-    d.rounded_rectangle((36,86,92,92),radius=3,fill='#22D3EE')
+    if ident in variants:
+        main,subtitle,accent=variants[ident]
+        d.rounded_rectangle((20,18,108,23),radius=2,fill=accent)
+        try:
+            title_font=ImageFont.truetype('DejaVuSans-Bold.ttf',27 if len(main)>3 else 34)
+            sub_font=ImageFont.truetype('DejaVuSans-Bold.ttf',13)
+        except OSError:
+            title_font=ImageFont.load_default(size=26)
+            sub_font=ImageFont.load_default(size=13)
+        d.text((64,60),main,font=title_font,anchor='mm',fill='#FFFFFF')
+        d.text((64,92),subtitle,font=sub_font,anchor='mm',fill=accent)
+    else:
+        # Shared DK fallback when neither official nor dedicated custom artwork exists.
+        try: font=ImageFont.truetype('DejaVuSans-Bold.ttf',38)
+        except OSError: font=ImageFont.load_default(size=38)
+        d.text((64,58),'DK',font=font,anchor='mm',fill='#FFFFFF')
+        d.rounded_rectangle((36,86,92,92),radius=3,fill='#22D3EE')
     return im
 
 def bounded_png(im):
