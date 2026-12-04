@@ -37,31 +37,31 @@
       "url": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/raw/branch/main/assets/logo.png"
     },
     "lpz-framegen": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     },
     "ps5-mvfg-base": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     },
     "ps5-mvfg-auto-baseps5": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     },
     "ps5-mvfg-auto-mvfg120": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     },
     "ps5-mvfg-fwprobe": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     },
     "ps5-mvfg-lsfg60": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     },
     "ps5-mvfg-mvfg120": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     },
     "gtavi-unlockfps": {
