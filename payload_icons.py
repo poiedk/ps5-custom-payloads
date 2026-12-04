@@ -51,56 +51,64 @@ def official(s):
     raise ValueError('no eligible upstream logo')
 
 def custom(s):
-    # Procedural neon artwork; model badges are explicit, never inferred.
-    variants={
-        'lpz-framegen':('LPZ','FPS',None,'#16C8EF','screen'),
-        'ps5-mvfg-base':('FG','FRAMEGEN','BASE','#22D3EE','pad'),
-        'ps5-mvfg-auto-baseps5':('AUTO','FRAMEGEN','BASE','#22D3EE','pad'),
-        'ps5-mvfg-auto-mvfg120':('AUTO','120 FPS','PRO','#A78BFA','screen'),
-        'ps5-mvfg-fwprobe':('FW','PROBE',None,'#FBBF24','chip'),
-        'ps5-mvfg-lsfg60':('60','LSFG','PRO','#34D399','screen'),
-        'ps5-mvfg-mvfg120':('120','MVFG','PRO','#A78BFA','screen'),
+    # Shared, small-screen-safe neon design. Official artwork is preferred by build_icons.
+    variants = {
+        'lpz-framegen': ('LPZ', 'FPS', None, '#A855F7', 'pad', None),
+        'ps5-mvfg-base': ('MVFG', None, 'BASE', '#22D3EE', 'pad', None),
+        'ps5-mvfg-auto-baseps5': ('MVFG', 'AUTO', 'BASE', '#22D3EE', 'pad', None),
+        'ps5-mvfg-auto-mvfg120': ('MVFG', 'AUTO', 'PRO', '#E879F9', 'pad', None),
+        'ps5-mvfg-fwprobe': ('MVFG', 'PROBE', None, '#38BDF8', 'chip', 'FW'),
+        'ps5-mvfg-lsfg60': ('MVFG', None, 'PRO', '#FACC15', 'screen', '60'),
+        'ps5-mvfg-mvfg120': ('MVFG', None, 'PRO', '#4ADE80', 'screen', '120'),
     }
-    im=Image.new('RGBA',(128,128),(0,0,0,0))
-    d=ImageDraw.Draw(im)
-    d.rounded_rectangle((3,3,124,124),radius=26,fill='#15213D',outline='#22D3EE',width=3)
-    d.rounded_rectangle((12,12,115,115),radius=19,outline='#52658D',width=2)
-    def font(sz):
-        try: return ImageFont.truetype('DejaVuSans-Bold.ttf',sz)
-        except OSError: return ImageFont.load_default(size=sz)
-    variant=variants.get(s['id'])
-    if variant:
-        main,subtitle,model,accent,symbol=variant
-        # Distinct functional pictograms, kept behind the primary label.
-        if symbol=='screen':
-            d.rounded_rectangle((23,26,105,79),radius=7,outline=accent,width=4)
-            d.line((64,80,64,86),fill=accent,width=3)
-            d.line((47,87,81,87),fill=accent,width=3)
-        elif symbol=='pad':
-            d.rounded_rectangle((18,33,110,82),radius=23,outline=accent,width=4)
-            d.line((34,53,48,53),fill=accent,width=3)
-            d.line((41,46,41,60),fill=accent,width=3)
-            d.ellipse((85,49,91,55),fill=accent)
-            d.ellipse((94,58,100,64),fill=accent)
-        elif symbol=='chip':
-            d.rounded_rectangle((32,28,94,79),radius=8,outline=accent,width=4)
-            for x in (42,58,74,90):
-                d.line((x,22,x,28),fill=accent,width=2)
-                d.line((x,79,x,85),fill=accent,width=2)
-            d.ellipse((75,64,91,80),outline=accent,width=3)
-            d.line((89,78,99,88),fill=accent,width=3)
-        if s['id'].startswith('ps5-mvfg-auto'):
-            d.arc((12,13,35,36),start=25,end=315,fill=accent,width=3)
-            d.polygon([(34,17),(35,28),(25,24)],fill=accent)
-        d.rounded_rectangle((14,13,114,24),radius=5,fill=accent)
-        d.text((64,55),main,font=font(26 if len(main)>3 else 31),anchor='mm',fill='#FFFFFF',stroke_width=1,stroke_fill='#15213D')
-        d.text((64,99),subtitle,font=font(12),anchor='mm',fill=accent)
-        if model:
-            d.rounded_rectangle((37,107,91,121),radius=6,fill=accent)
-            d.text((64,114),model,font=font(10),anchor='mm',fill='#15213D')
-    else:
-        d.text((64,58),'DK',font=font(38),anchor='mm',fill='#FFFFFF')
-        d.rounded_rectangle((36,86,92,92),radius=3,fill='#22D3EE')
+    im = Image.new('RGBA', (128, 128), '#080E22')
+    d = ImageDraw.Draw(im)
+    def font(size):
+        try: return ImageFont.truetype('DejaVuSans-Bold.ttf', size)
+        except OSError: return ImageFont.load_default(size=size)
+    variant = variants.get(s['id'])
+    if not variant:
+        d.rounded_rectangle((4,4,123,123),radius=22,outline='#22D3EE',width=4)
+        d.text((64,60),'DK',font=font(43),anchor='mm',fill='white')
+        return im
+    title,detail,model,accent,symbol,value = variant
+    # One quiet frame and a consistent layout. Avoid microtype at 64px.
+    d.rounded_rectangle((4,4,123,123),radius=22,outline=accent,width=4)
+    d.rounded_rectangle((10,10,117,117),radius=18,outline='#294267',width=1)
+    d.text((64,27),title,font=font(24 if len(title)<=4 else 20),anchor='mm',fill='#F8FAFF')
+    # Identical normalized DualSense-inspired outline wherever a controller appears.
+    # No resize or layout shifts for AUTO: draw the same points in every variant.
+    if symbol == 'pad':
+        points=[(28,53),(33,47),(42,44),(51,47),(77,47),(86,44),(95,47),
+                (100,53),(105,72),(103,79),(98,81),(91,77),(83,68),
+                (45,68),(37,77),(30,81),(25,79),(23,72)]
+        d.line(points+[points[0]],fill=accent,width=4,joint='curve')
+        d.line((36,57,46,57),fill=accent,width=2)
+        d.line((41,52,41,62),fill=accent,width=2)
+        for x,y in ((88,54),(95,59),(88,64),(81,59)):
+            d.ellipse((x-2,y-2,x+2,y+2),fill=accent)
+        d.ellipse((49,61,55,67),outline=accent,width=2)
+        d.ellipse((73,61,79,67),outline=accent,width=2)
+    elif symbol == 'screen':
+        d.rounded_rectangle((31,47,97,79),radius=5,outline=accent,width=4)
+        d.line((64,80,64,87),fill=accent,width=3)
+        d.line((50,88,78,88),fill=accent,width=3)
+        d.text((64,62),value,font=font(24),anchor='mm',fill='#F8FAFF')
+    elif symbol == 'chip':
+        d.rounded_rectangle((42,46,86,84),radius=5,outline=accent,width=4)
+        for n in (50,62,74):
+            d.line((n,40,n,46),fill=accent,width=2)
+            d.line((n,84,n,90),fill=accent,width=2)
+        d.text((64,64),value,font=font(18),anchor='mm',fill='#F8FAFF')
+    if detail:
+        # AUTO lives below the controller, never overlapping or shrinking it.
+        d.text((64,91),detail,font=font(16 if detail=='AUTO' else 13),
+               anchor='mm',fill='#F8FAFF')
+    if model:
+        d.rounded_rectangle((32,103,96,119),radius=7,fill=accent)
+        d.text((64,111),model,font=font(12),anchor='mm',fill='#071127')
+    elif not detail:
+        d.text((64,109),'FRAMEGEN',font=font(11),anchor='mm',fill=accent)
     return im
 
 def bounded_png(im):
