@@ -63,6 +63,10 @@
     "ps5-mvfg-mvfg120": {
       "type": "custom",
       "reason": "no eligible upstream logo"
+    },
+    "gtavi-unlockfps": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/HSgod/ps5-fpsunlocker-gta6/main/assets/icon.png"
     }
   }
 }
