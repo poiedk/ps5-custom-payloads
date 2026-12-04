@@ -115,6 +115,8 @@ def bounded_png(im):
                 return data
     raise ValueError('icon cannot fit PLDMGR limit')
 
+PROCEDURAL_IDS = {'lpz-framegen', 'ps5-mvfg-base', 'ps5-mvfg-auto-baseps5', 'ps5-mvfg-auto-mvfg120', 'ps5-mvfg-fwprobe', 'ps5-mvfg-lsfg60', 'ps5-mvfg-mvfg120'}
+
 def build_icons(results,sources,previous=None,previous_icons=None):
     icons={}; report={}
     previous=previous or {}
@@ -128,7 +130,7 @@ def build_icons(results,sources,previous=None,previous_icons=None):
             old=previous.get(s['id'],{})
             old_key=old.get('icon_key')
             old_data=previous_icons.get(old_key)
-            if old_data and old_data.startswith('data:image/png;base64,'):
+            if old.get('icon_key') and old_data and old_data.startswith('data:image/png;base64,') and s['id'] not in PROCEDURAL_IDS:
                 try:
                     raw=base64.b64decode(old_data.split(',',1)[1],validate=True)
                     with Image.open(io.BytesIO(raw)) as old_image:
