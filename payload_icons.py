@@ -55,17 +55,15 @@ def custom(s):
     if path.is_file():
         with Image.open(path) as im:
             return im.convert('RGBA')
-    palette=['#155E75','#4338CA','#9D174D','#166534','#92400E','#374151','#6D28D9','#075985']
-    digest=hashlib.sha256(s['id'].encode()).digest()
+    # Shared DK fallback for payloads without an official or dedicated custom icon.
     im=Image.new('RGBA',(128,128),(0,0,0,0))
     d=ImageDraw.Draw(im)
-    d.rounded_rectangle((3,3,124,124),radius=27,fill=palette[digest[0]%len(palette)])
-    d.rounded_rectangle((9,9,118,118),radius=22,outline='#FFFFFF55',width=2)
-    aliases={'kraken-mount':'KM','shadowkraken':'SK','alembic':'AL','prosperomgr':'PM','hearbridge':'HB','omnipad-ce':'CE','omnipad':'OP','lz4-compression':'LZ4','glm':'GLM','ghosttoothapi':'GT','anypad':'AP'}
-    label=aliases.get(s['id'],s['name'][:2].upper())
-    try: font=ImageFont.truetype('DejaVuSans-Bold.ttf',43 if len(label)>2 else 50)
-    except OSError: font=ImageFont.load_default(size=40)
-    d.text((64,61),label,font=font,anchor='mm',fill='white')
+    d.rounded_rectangle((3,3,124,124),radius=26,fill='#15213D',outline='#22D3EE',width=3)
+    d.rounded_rectangle((12,12,115,115),radius=19,outline='#52658D',width=2)
+    try: font=ImageFont.truetype('DejaVuSans-Bold.ttf',38)
+    except OSError: font=ImageFont.load_default(size=38)
+    d.text((64,58),'DK',font=font,anchor='mm',fill='#FFFFFF')
+    d.rounded_rectangle((36,86,92,92),radius=3,fill='#22D3EE')
     return im
 
 def bounded_png(im):
