@@ -118,5 +118,12 @@
     "name": "PS5 MVFG 120 PS5 Pro",
     "pattern": "^mvfg120\\.elf$",
     "prerelease": false
+  },
+  {
+    "id": "gtavi-unlockfps",
+    "repo": "HSgod/ps5-fpsunlocker-gta6",
+    "name": "ViceTuner",
+    "pattern": "^ViceTuner(?:[_-]v?[0-9.]+)?\\.elf$",
+    "prerelease": false
   }
 ]
