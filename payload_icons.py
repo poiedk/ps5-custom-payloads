@@ -56,21 +56,43 @@ def custom(s):
         'lpz-framegen': ('LPZ', 'FPS', None, '#A855F7', 'pad', None),
         'ps5-mvfg-base': ('MVFG', None, 'BASE', '#22D3EE', 'pad', None),
         'ps5-mvfg-auto-baseps5': ('MVFG', 'AUTO', 'BASE', '#22D3EE', 'pad', None),
-        'ps5-mvfg-auto-mvfg120': ('MVFG', 'AUTO', 'PRO', '#E879F9', 'pad', None),
+        'ps5-mvfg-auto-mvfg120': ('MVFG', 'AUTO', '120HZ', '#E879F9', 'pad', None),
         'ps5-mvfg-fwprobe': ('MVFG', 'PROBE', None, '#38BDF8', 'chip', 'FW'),
-        'ps5-mvfg-lsfg60': ('MVFG', None, 'PRO', '#FACC15', 'screen', '60'),
-        'ps5-mvfg-mvfg120': ('MVFG', None, 'PRO', '#4ADE80', 'screen', '120'),
+        'ps5-mvfg-lsfg60': ('MVFG', None, 'LSFG', '#FACC15', 'screen', '60'),
+        'ps5-mvfg-mvfg120': ('MVFG', None, '120HZ', '#4ADE80', 'screen', '120'),
     }
-    im = Image.new('RGBA', (128, 128), '#080E22')
-    d = ImageDraw.Draw(im)
+    # Render at 4x and downsample for smooth neon edges and typography.
+    scale = 4
+    im = Image.new('RGBA', (128*scale, 128*scale), '#080E22')
+    raw = ImageDraw.Draw(im)
+    class ScaledDraw:
+        def coords(self, xy):
+            if isinstance(xy[0], (tuple, list)):
+                return [(x*scale, y*scale) for x,y in xy]
+            return tuple(v*scale for v in xy)
+        def rounded_rectangle(self, xy, **kw):
+            kw['radius'] = kw.get('radius',0)*scale
+            kw['width'] = kw.get('width',1)*scale
+            raw.rounded_rectangle(self.coords(xy), **kw)
+        def line(self, xy, **kw):
+            kw['width'] = kw.get('width',1)*scale
+            raw.line(self.coords(xy), **kw)
+        def ellipse(self, xy, **kw):
+            kw['width'] = kw.get('width',1)*scale
+            raw.ellipse(self.coords(xy), **kw)
+        def text(self, xy, value, **kw):
+            raw.text(self.coords(xy), value, **kw)
+    d = ScaledDraw()
+    def finish():
+        return im.resize((128,128), Image.Resampling.LANCZOS)
     def font(size):
-        try: return ImageFont.truetype('DejaVuSans-Bold.ttf', size)
-        except OSError: return ImageFont.load_default(size=size)
+        try: return ImageFont.truetype('DejaVuSans-Bold.ttf', size*scale)
+        except OSError: return ImageFont.load_default(size=size*scale)
     variant = variants.get(s['id'])
     if not variant:
         d.rounded_rectangle((4,4,123,123),radius=22,outline='#22D3EE',width=4)
         d.text((64,60),'DK',font=font(43),anchor='mm',fill='white')
-        return im
+        return finish()
     title,detail,model,accent,symbol,value = variant
     # One quiet frame and a consistent layout. Avoid microtype at 64px.
     d.rounded_rectangle((4,4,123,123),radius=22,outline=accent,width=4)
@@ -109,7 +131,7 @@ def custom(s):
         d.text((64,111),model,font=font(12),anchor='mm',fill='#071127')
     elif not detail:
         d.text((64,109),'FRAMEGEN',font=font(11),anchor='mm',fill=accent)
-    return im
+    return finish()
 
 def bounded_png(im):
     for size in (128,112,96,80,64,48,32):
