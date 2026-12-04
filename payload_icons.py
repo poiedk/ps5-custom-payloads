@@ -166,20 +166,33 @@ def build_icons(results,sources,previous=None,previous_icons=None):
             report[s['id']]={'type':'upstream','url':source}
         except Exception as e:
             old=previous.get(s['id'],{})
-            old_key=old.get('icon_key')
-            old_data=previous_icons.get(old_key)
-            if old.get('icon_key') and old_data and old_data.startswith('data:image/png;base64,') and (old.get('icon_source')=='upstream' or s['id'] not in PROCEDURAL_IDS):
+            old_data=previous_icons.get(old.get('icon_key'))
+            approved=approved_custom(s)
+            # Preserve the already published image until a reviewed custom asset
+            # is committed. Never replace a previously official icon on a
+            # temporary upstream lookup failure.
+            retain_first=(old.get('icon_source') in ('upstream','retained'))
+            def retained_image():
+                if not isinstance(old_data,str) or not old_data.startswith('data:image/png;base64,'):
+                    return None
                 try:
                     raw=base64.b64decode(old_data.split(',',1)[1],validate=True)
                     with Image.open(io.BytesIO(raw)) as old_image:
-                        im=old_image.convert('RGBA')
-                    source='previous catalog'
-                    report[s['id']]={'type':'retained','reason':str(e)}
+                        return old_image.convert('RGBA')
                 except Exception:
-                    im=approved_custom(s) or custom(s)
-                    report[s['id']]={'type':'custom','reason':str(e)}
+                    return None
+            retained=retained_image()
+            if retain_first and retained is not None:
+                im=retained
+                report[s['id']]={'type':'retained','reason':str(e)}
+            elif approved is not None:
+                im=approved
+                report[s['id']]={'type':'custom','reason':str(e)}
+            elif retained is not None:
+                im=retained
+                report[s['id']]={'type':'retained','reason':str(e)}
             else:
-                im=approved_custom(s) or custom(s)
+                im=custom(s)
                 report[s['id']]={'type':'custom','reason':str(e)}
         data=bounded_png(im)
         key=hashlib.sha256(data).hexdigest()
