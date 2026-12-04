@@ -80,16 +80,32 @@ def bounded_png(im):
                 return data
     raise ValueError('icon cannot fit PLDMGR limit')
 
-def build_icons(results,sources):
+def build_icons(results,sources,previous=None,previous_icons=None):
     icons={}; report={}
+    previous=previous or {}
+    previous_icons=previous_icons or {}
     for entry in results:
         s=sources[entry['id']]
         try:
             im,source=official(s)
             report[s['id']]={'type':'upstream','url':source}
         except Exception as e:
-            im=custom(s)
-            report[s['id']]={'type':'custom','reason':str(e)}
+            old=previous.get(s['id'],{})
+            old_key=old.get('icon_key')
+            old_data=previous_icons.get(old_key)
+            if old_data and old_data.startswith('data:image/png;base64,'):
+                try:
+                    raw=base64.b64decode(old_data.split(',',1)[1],validate=True)
+                    with Image.open(io.BytesIO(raw)) as old_image:
+                        im=old_image.convert('RGBA')
+                    source='previous catalog'
+                    report[s['id']]={'type':'retained','reason':str(e)}
+                except Exception:
+                    im=custom(s)
+                    report[s['id']]={'type':'custom','reason':str(e)}
+            else:
+                im=custom(s)
+                report[s['id']]={'type':'custom','reason':str(e)}
         data=bounded_png(im)
         key=hashlib.sha256(data).hexdigest()
         icons[key]='data:image/png;base64,'+base64.b64encode(data).decode('ascii')
