@@ -8,6 +8,7 @@ on:
       - sources.json
       - update.py
       - payload_icons.py
+      - 'custom_icons/**'
       - .github/workflows/update.yml
 permissions:
   contents: write
