@@ -125,5 +125,12 @@
     "name": "ViceTuner",
     "pattern": "^ViceTuner(?:[_-]v?[0-9.]+)?\\.elf$",
     "prerelease": false
+  },
+  {
+    "id": "nasbridge",
+    "repo": "J7mbo/nasbridge-ps5",
+    "name": "NASBridge",
+    "pattern": "^NASBridge[-_]v?[0-9.]+\\.elf$",
+    "prerelease": false
   }
 ]
