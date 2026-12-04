@@ -11,7 +11,8 @@
     "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
     "source": "https://github.com/quer3q/kraken-mount/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "d74089e0337bb63ace1bb1885260ce2a01ba5479e84b7c678e8c80ce5ddb2baf"
+    "icon_key": "d74089e0337bb63ace1bb1885260ce2a01ba5479e84b7c678e8c80ce5ddb2baf",
+    "icon_source": "upstream"
   },
   {
     "id": "alembic",
@@ -25,7 +26,8 @@
     "checksum": "e4ec1b18440be390dffaf1cf75f3efed3c6f7b8bd341e58243ae4ca17e778e47",
     "source": "https://github.com/fthdgn-gh/Alembic/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "6d2b2f1f9e59077ac9a3f53973bfff83634b2e8fa8016baca3b80d301752391a"
+    "icon_key": "6d2b2f1f9e59077ac9a3f53973bfff83634b2e8fa8016baca3b80d301752391a",
+    "icon_source": "upstream"
   },
   {
     "id": "prosperomgr",
@@ -39,7 +41,8 @@
     "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
     "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "e1268ca37e897a6dcfc10c859cfebf09e9d48120fdd13dc4b83c2e4c21c3ef46"
+    "icon_key": "e1268ca37e897a6dcfc10c859cfebf09e9d48120fdd13dc4b83c2e4c21c3ef46",
+    "icon_source": "upstream"
   },
   {
     "id": "hearbridge",
@@ -53,7 +56,8 @@
     "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
     "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "6024268c948f4a4a0e4678f816e31f4cda79cef26cfca498d042bb3ebf0a9ad9"
+    "icon_key": "6024268c948f4a4a0e4678f816e31f4cda79cef26cfca498d042bb3ebf0a9ad9",
+    "icon_source": "upstream"
   },
   {
     "id": "omnipad-ce",
@@ -67,7 +71,8 @@
     "checksum": "27e272bd42844652a2ded2e3252422a2e802c98313509805da41e6929dd90fc2",
     "source": "https://github.com/jpemendonca/OmniPad-CE/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "176ed3b6da4419d93fb641d7879e477088fbe1f3fe33725c9b773b8a6105d4d9"
+    "icon_key": "176ed3b6da4419d93fb641d7879e477088fbe1f3fe33725c9b773b8a6105d4d9",
+    "icon_source": "upstream"
   },
   {
     "id": "glm",
@@ -81,7 +86,8 @@
     "checksum": "79343fc3074124b45ba165f7800a72ae2710ccb13d10f5493fd9f68a7db20d8e",
     "source": "https://github.com/leedsy90/game-library-manager-ps5/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "9591c620b25998e5800df6326893cd9ad8790b917d1b308a1409ae814ac3583b"
+    "icon_key": "9591c620b25998e5800df6326893cd9ad8790b917d1b308a1409ae814ac3583b",
+    "icon_source": "upstream"
   },
   {
     "id": "ghosttoothapi",
@@ -95,7 +101,8 @@
     "checksum": "9252b95bdf019f83628e454d03c15709fd2a59abf1f218e3d02f141eae1e9a19",
     "source": "https://github.com/StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "baa7b8eb6f1949ec38276d3da26e73d52d939624202625ec26c1228f4d4c74f6"
+    "icon_key": "baa7b8eb6f1949ec38276d3da26e73d52d939624202625ec26c1228f4d4c74f6",
+    "icon_source": "upstream"
   },
   {
     "id": "anypad",
@@ -109,7 +116,8 @@
     "checksum": "08ebdc013810d2a54f879ac3033a969c62280dccfc2a1ea4a04b161b891db816",
     "source": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "51a9d9db433222d2d21d1d4100d2b37261a0415f36d39f783cc31baf5d8c8227"
+    "icon_key": "51a9d9db433222d2d21d1d4100d2b37261a0415f36d39f783cc31baf5d8c8227",
+    "icon_source": "upstream"
   },
   {
     "id": "lpz-framegen",
@@ -123,7 +131,8 @@
     "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
     "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "4a5323c9593d103314d682a1016eb6f466947d0c7bc562f3d26b63e691df25ad"
+    "icon_key": "5d9f030f758f481fad364784022c64da1a05207fcf670c3ecf31c00c3c0d6735",
+    "icon_source": "custom"
   },
   {
     "id": "ps5-mvfg-base",
@@ -137,7 +146,8 @@
     "checksum": "ef8ab11672fcea4b09a0cbfb22f6415a7c56b5f522b68cb0687a2b2609487796",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "912044160a22ca6653489e7cd3f9252ab26d9543ac9c11b825a4f2c439bde47d"
+    "icon_key": "e324bcb625fccdbd8c28aaf33569c82730168c72e88823dc279885bc4c5c2402",
+    "icon_source": "custom"
   },
   {
     "id": "ps5-mvfg-auto-baseps5",
@@ -151,7 +161,8 @@
     "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "0bcfa4e8a147e09c20525f5a3241f6053febb1e85f00326c2cbf005a7d7c66ec"
+    "icon_key": "b0e145c1500bfb500416b288e9b47e60aa62bb160242b4d06b0da8d91caa84e1",
+    "icon_source": "custom"
   },
   {
     "id": "ps5-mvfg-auto-mvfg120",
@@ -165,7 +176,8 @@
     "checksum": "0e11382f54fe54ef715c71aff9113c8cc4cc601d9c8a5240fa45304d3ce5933f",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "541ea928b7a1ba02d805626510c5e068ce1ed29b59f2900dca777e2206d55c0a"
+    "icon_key": "ce2d9e1bad13e959c9deb6c6fc583591ccf6061aa7c8feca8e87f6b87b52ae6a",
+    "icon_source": "custom"
   },
   {
     "id": "ps5-mvfg-fwprobe",
@@ -179,7 +191,8 @@
     "checksum": "72b5fb404e595b0f25fc13c9524ce17d6279023970b9fc03459914dbaa969aef",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "4aa5d0b2c0ff7326f646b4ed1f4f84a1cc00a1f0155a79d1b0e0d778724330dc"
+    "icon_key": "539115b16d211dcbb1dbe73fd90e92a14a828fb968a640b950270e8f8828c305",
+    "icon_source": "custom"
   },
   {
     "id": "ps5-mvfg-lsfg60",
@@ -193,7 +206,8 @@
     "checksum": "2e52a653672dc01b46bdb2a669976b63142bced641b30028666a25a9d1dedcc3",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "e116c87d0517baf9de3a23d40632e75182b143663efab6850e5b3f729c7946bd"
+    "icon_key": "532dd012583096e4acfa39ee0e23104455b4dc7677f9d5813495f896e221e7b5",
+    "icon_source": "custom"
   },
   {
     "id": "ps5-mvfg-mvfg120",
@@ -207,7 +221,8 @@
     "checksum": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "536dd563b5054274f16fa538cbcee3819a4d96e81e065451bf64de75de3d122d"
+    "icon_key": "d11de27d2c8112467a6673af6c0fe978341278ae78213246af47f17fa9b71e74",
+    "icon_source": "custom"
   },
   {
     "id": "gtavi-unlockfps",
@@ -221,6 +236,7 @@
     "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
     "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "a9b65ba8c802aa57b21be3e0e493405d29cd496e086698f4aa38a2d17d91503e"
+    "icon_key": "a9b65ba8c802aa57b21be3e0e493405d29cd496e086698f4aa38a2d17d91503e",
+    "icon_source": "upstream"
   }
 ]

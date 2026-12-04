@@ -33,8 +33,8 @@
       "url": "https://raw.githubusercontent.com/StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher/main/media/brand/logo.png"
     },
     "anypad": {
-      "type": "retained",
-      "reason": "no eligible upstream logo"
+      "type": "upstream",
+      "url": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/raw/branch/main/assets/logo.png"
     },
     "lpz-framegen": {
       "type": "custom",
