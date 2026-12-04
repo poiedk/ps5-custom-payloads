@@ -67,6 +67,10 @@
     "gtavi-unlockfps": {
       "type": "upstream",
       "url": "https://raw.githubusercontent.com/HSgod/ps5-fpsunlocker-gta6/main/assets/icon.png"
+    },
+    "nasbridge": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/J7mbo/nasbridge-ps5/main/app/sce_sys/icon0.png"
     }
   }
 }

@@ -238,5 +238,20 @@
     "description": "Verify firmware compatibility before use.",
     "icon_key": "a9b65ba8c802aa57b21be3e0e493405d29cd496e086698f4aa38a2d17d91503e",
     "icon_source": "upstream"
+  },
+  {
+    "id": "nasbridge",
+    "name": "NASBridge",
+    "filename": "nasbridge.elf",
+    "url": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.7.0/NASBridge-0.7.0.elf",
+    "source_direct": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.7.0/NASBridge-0.7.0.elf",
+    "version": "v0.7.0",
+    "last_update": "2026-11-26",
+    "category": "Utilities & Tools",
+    "checksum": "6737ae3cbb0507ca3c45d6cdeb26c428a931ad9a7c0b7cfc6e08aa295b2dc74c",
+    "source": "https://github.com/J7mbo/nasbridge-ps5/releases",
+    "description": "Verify firmware compatibility before use.",
+    "icon_key": "adb4a5b4aac3bfb0a639fd5c93079d427232e6c050aea96a4e7577d1b992f268",
+    "icon_source": "upstream"
   }
 ]
