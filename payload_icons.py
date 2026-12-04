@@ -51,37 +51,55 @@ def official(s):
     raise ValueError('no eligible upstream logo')
 
 def custom(s):
-    # All custom artwork is drawn at build time; no custom PNG assets are read.
-    ident=s['id']
+    # Procedural neon artwork; model badges are explicit, never inferred.
     variants={
-        'lpz-framegen':('LPZ','FRAMEGEN','#16C8EF'),
-        'ps5-mvfg-auto-baseps5':('AUTO','BASE PS5','#22D3EE'),
-        'ps5-mvfg-auto-mvfg120':('AUTO','MVFG 120','#A78BFA'),
-        'ps5-mvfg-base':('MVFG','BASE','#22D3EE'),
-        'ps5-mvfg-fwprobe':('FW','PROBE','#FBBF24'),
-        'ps5-mvfg-lsfg60':('LSFG','60 FPS','#34D399'),
-        'ps5-mvfg-mvfg120':('MVFG','120 FPS','#A78BFA'),
+        'lpz-framegen':('LPZ','FPS',None,'#16C8EF','screen'),
+        'ps5-mvfg-base':('FG','FRAMEGEN','BASE','#22D3EE','pad'),
+        'ps5-mvfg-auto-baseps5':('AUTO','FRAMEGEN','BASE','#22D3EE','pad'),
+        'ps5-mvfg-auto-mvfg120':('AUTO','120 FPS','PRO','#A78BFA','screen'),
+        'ps5-mvfg-fwprobe':('FW','PROBE',None,'#FBBF24','chip'),
+        'ps5-mvfg-lsfg60':('60','LSFG','PRO','#34D399','screen'),
+        'ps5-mvfg-mvfg120':('120','MVFG','PRO','#A78BFA','screen'),
     }
     im=Image.new('RGBA',(128,128),(0,0,0,0))
     d=ImageDraw.Draw(im)
     d.rounded_rectangle((3,3,124,124),radius=26,fill='#15213D',outline='#22D3EE',width=3)
     d.rounded_rectangle((12,12,115,115),radius=19,outline='#52658D',width=2)
-    if ident in variants:
-        main,subtitle,accent=variants[ident]
-        d.rounded_rectangle((20,18,108,23),radius=2,fill=accent)
-        try:
-            title_font=ImageFont.truetype('DejaVuSans-Bold.ttf',27 if len(main)>3 else 34)
-            sub_font=ImageFont.truetype('DejaVuSans-Bold.ttf',13)
-        except OSError:
-            title_font=ImageFont.load_default(size=26)
-            sub_font=ImageFont.load_default(size=13)
-        d.text((64,60),main,font=title_font,anchor='mm',fill='#FFFFFF')
-        d.text((64,92),subtitle,font=sub_font,anchor='mm',fill=accent)
+    def font(sz):
+        try: return ImageFont.truetype('DejaVuSans-Bold.ttf',sz)
+        except OSError: return ImageFont.load_default(size=sz)
+    variant=variants.get(s['id'])
+    if variant:
+        main,subtitle,model,accent,symbol=variant
+        # Distinct functional pictograms, kept behind the primary label.
+        if symbol=='screen':
+            d.rounded_rectangle((23,26,105,79),radius=7,outline=accent,width=4)
+            d.line((64,80,64,86),fill=accent,width=3)
+            d.line((47,87,81,87),fill=accent,width=3)
+        elif symbol=='pad':
+            d.rounded_rectangle((18,33,110,82),radius=23,outline=accent,width=4)
+            d.line((34,53,48,53),fill=accent,width=3)
+            d.line((41,46,41,60),fill=accent,width=3)
+            d.ellipse((85,49,91,55),fill=accent)
+            d.ellipse((94,58,100,64),fill=accent)
+        elif symbol=='chip':
+            d.rounded_rectangle((32,28,94,79),radius=8,outline=accent,width=4)
+            for x in (42,58,74,90):
+                d.line((x,22,x,28),fill=accent,width=2)
+                d.line((x,79,x,85),fill=accent,width=2)
+            d.ellipse((75,64,91,80),outline=accent,width=3)
+            d.line((89,78,99,88),fill=accent,width=3)
+        if s['id'].startswith('ps5-mvfg-auto'):
+            d.arc((12,13,35,36),start=25,end=315,fill=accent,width=3)
+            d.polygon([(34,17),(35,28),(25,24)],fill=accent)
+        d.rounded_rectangle((14,13,114,24),radius=5,fill=accent)
+        d.text((64,55),main,font=font(26 if len(main)>3 else 31),anchor='mm',fill='#FFFFFF',stroke_width=1,stroke_fill='#15213D')
+        d.text((64,99),subtitle,font=font(12),anchor='mm',fill=accent)
+        if model:
+            d.rounded_rectangle((37,107,91,121),radius=6,fill=accent)
+            d.text((64,114),model,font=font(10),anchor='mm',fill='#15213D')
     else:
-        # Shared DK fallback when neither official nor dedicated custom artwork exists.
-        try: font=ImageFont.truetype('DejaVuSans-Bold.ttf',38)
-        except OSError: font=ImageFont.load_default(size=38)
-        d.text((64,58),'DK',font=font,anchor='mm',fill='#FFFFFF')
+        d.text((64,58),'DK',font=font(38),anchor='mm',fill='#FFFFFF')
         d.rounded_rectangle((36,86,92,92),radius=3,fill='#22D3EE')
     return im
 
