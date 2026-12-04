@@ -50,6 +50,14 @@ def official(s):
             continue
     raise ValueError('no eligible upstream logo')
 
+def approved_custom(s):
+    """Load a reviewed PNG from custom_icons/ when present."""
+    path=Path(__file__).resolve().parent/'custom_icons'/(s['id']+'.png')
+    if not path.is_file():
+        return None
+    with Image.open(path) as asset:
+        return asset.convert('RGBA').resize((128,128),Image.Resampling.LANCZOS)
+
 def custom(s):
     # Shared, small-screen-safe neon design. Official artwork is preferred by build_icons.
     variants = {
@@ -160,7 +168,7 @@ def build_icons(results,sources,previous=None,previous_icons=None):
             old=previous.get(s['id'],{})
             old_key=old.get('icon_key')
             old_data=previous_icons.get(old_key)
-            if old.get('icon_key') and old_data and old_data.startswith('data:image/png;base64,') and s['id'] not in PROCEDURAL_IDS:
+            if old.get('icon_key') and old_data and old_data.startswith('data:image/png;base64,') and (old.get('icon_source')=='upstream' or s['id'] not in PROCEDURAL_IDS):
                 try:
                     raw=base64.b64decode(old_data.split(',',1)[1],validate=True)
                     with Image.open(io.BytesIO(raw)) as old_image:
@@ -168,13 +176,14 @@ def build_icons(results,sources,previous=None,previous_icons=None):
                     source='previous catalog'
                     report[s['id']]={'type':'retained','reason':str(e)}
                 except Exception:
-                    im=custom(s)
+                    im=approved_custom(s) or custom(s)
                     report[s['id']]={'type':'custom','reason':str(e)}
             else:
-                im=custom(s)
+                im=approved_custom(s) or custom(s)
                 report[s['id']]={'type':'custom','reason':str(e)}
         data=bounded_png(im)
         key=hashlib.sha256(data).hexdigest()
         icons[key]='data:image/png;base64,'+base64.b64encode(data).decode('ascii')
         entry['icon_key']=key
+        entry['icon_source']=report[s['id']]['type']
     return {'icons':icons},report
