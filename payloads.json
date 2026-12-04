@@ -123,7 +123,7 @@
     "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
     "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "57dc32a0ed5bcaaef679b33a80d226a67bca13d0a20ef723922c00fa8ff8a862"
+    "icon_key": "6e294bdd35d8bbcb7b18a310d1638df1a3633cd2a18ec159367edbd21ec84fdf"
   },
   {
     "id": "ps5-mvfg-base",
@@ -137,7 +137,7 @@
     "checksum": "ef8ab11672fcea4b09a0cbfb22f6415a7c56b5f522b68cb0687a2b2609487796",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "b2c0c114ae637583150b9e33cb146048acc91eae642a8a7b8a9df27d25680a42"
+    "icon_key": "e2b881fc8b506e76deddf1c2d783a568104e39a37ff4bcee32a5e3d8ab0e8f45"
   },
   {
     "id": "ps5-mvfg-auto-baseps5",
@@ -151,7 +151,7 @@
     "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "d1fe361f1151b3703109aeec71ee7cd9555a7d04b6bb5055a048c812f1c68e14"
+    "icon_key": "ef3f6d51462908890fcfa078eea07e799a0516ac02955decde16c120aa6b9110"
   },
   {
     "id": "ps5-mvfg-auto-mvfg120",
@@ -165,7 +165,7 @@
     "checksum": "0e11382f54fe54ef715c71aff9113c8cc4cc601d9c8a5240fa45304d3ce5933f",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "0881958ab738102922ad4343d4c8e2f5268ff326925d6cfe8abb30f0813e259c"
+    "icon_key": "b021b7dc8a2823e891f9095e38e75631f654e4c98184eb57fff658a28cc906fd"
   },
   {
     "id": "ps5-mvfg-fwprobe",
@@ -179,7 +179,7 @@
     "checksum": "72b5fb404e595b0f25fc13c9524ce17d6279023970b9fc03459914dbaa969aef",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "a69c69af5a7ef6357c30a559e7465667f441f8f4b33f6e710bad2e95e680f6cc"
+    "icon_key": "abfcd386dab9fbaf1550b609e9d8661e87f0e3a0e399452ae15f30067aa306d8"
   },
   {
     "id": "ps5-mvfg-lsfg60",
@@ -193,7 +193,7 @@
     "checksum": "2e52a653672dc01b46bdb2a669976b63142bced641b30028666a25a9d1dedcc3",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "34979b7914547ca26e5c4a5ae5d2a3d0aa3e180f275cb2581ea4cac2c5abfefe"
+    "icon_key": "c21d2b85151c5c1d401b015cf00a0fe231cb2146db55a38fe8129ad86f40720c"
   },
   {
     "id": "ps5-mvfg-mvfg120",
@@ -207,7 +207,7 @@
     "checksum": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "description": "Verify firmware compatibility before use.",
-    "icon_key": "8a0534880f4dab6bdfc0f5ace9f10d00305f0811b4d83d3228f1b9f1fda0e12c"
+    "icon_key": "1b7b8700145d2f42fffcab72dcb857a144796aa51d1724981c5197bea26e8c3a"
   },
   {
     "id": "gtavi-unlockfps",
