@@ -62,7 +62,7 @@ def select(s, releases):
         if not url.lower().startswith((host+s['repo']+'/releases/download/').lower()):
             raise ValueError('unexpected download URL')
         digest = (codeberg_digest(s,r,a) or asset_digest(a,url)) if s.get('provider')=='codeberg' else asset_digest(a,url)
-        return dict(id=s['id'],name=s['name'],filename=s['id']+'.elf',url=url,source_direct=url,version=r['tag_name'],last_update=r['published_at'][:10],category='Utilities & Tools',checksum=digest[7:].lower(),source=host+s['repo']+'/releases',description=('MANUAL LAUNCH ONLY. Bundles kstuff-lite and ShadowMountPlus; may conflict with an existing jailbreak payload chain. Verify PS5 firmware 13.60 and active services before running.' if s['id']=='titan-core' else 'Verify firmware compatibility before use.'))
+        return dict(id=s['id'],name=s['name'],filename=s['id']+'.elf',url=url,source_direct=url,version=r['tag_name'],last_update=r['published_at'][:10],category='Utilities & Tools',checksum=digest[7:].lower(),source=host+s['repo']+'/releases',description=('MANUAL LAUNCH ONLY. Bundles kstuff-lite and ShadowMountPlus; may conflict with an existing jailbreak payload chain. Verify PS5 firmware 13.60 and active services before running.' if s['id']=='titan-core' else s.get('description','Verify firmware compatibility before use.')))
     raise ValueError('no matching release asset')
 def write(path,data):
     path.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
@@ -83,6 +83,8 @@ def main():
         raise SystemExit('No qualifying assets; refusing to overwrite catalog')
     previous_icons=json.loads((ROOT/'icons.json').read_text()).get('icons',{}) if (ROOT/'icons.json').exists() else {}
     icons,icon_report=build_icons(results,{s['id']:s for s in sources},previous,previous_icons)
+    # Keep historical icons for payloads already installed in PLDMGR.
+    icons['icons'] = {**previous_icons, **icons['icons']}
     write(ROOT/'icons.json',icons)
     write(OUT,{'name':'DK PS5 Custom Payloads','icons_url':'icons.json','payloads':results})
     write(ROOT/'payloads.json',results)
