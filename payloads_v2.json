@@ -149,7 +149,7 @@
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
       "description": "Auto-launcher. Unified PS5 / Slim / Pro build, 60/120 Hz modes. Final v0.9 not tested on base PS5 by upstream. Requires your own Lossless.dll 3.2.2.0 at /data/ps5-lsfg/Lossless.dll. See official release notes.",
-      "icon_key": "ce2d9e1bad13e959c9deb6c6fc583591ccf6061aa7c8feca8e87f6b87b52ae6a",
+      "icon_key": "c02d3f46a5354e106ad3587c8eada1dccefb0599d6ff3c44b209108067d47559",
       "icon_source": "custom"
     },
     {
@@ -164,7 +164,7 @@
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
       "description": "Verify firmware compatibility before use.",
-      "icon_key": "539115b16d211dcbb1dbe73fd90e92a14a828fb968a640b950270e8f8828c305",
+      "icon_key": "68de39c27ac18beb41a0ba1c3e31f7eb1bcc34bd2ecf654c2253bf2bbfc225d8",
       "icon_source": "custom"
     },
     {
@@ -179,7 +179,7 @@
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
       "description": "Single launch. Unified PS5 / Slim / Pro build, 60/120 Hz modes. Final v0.9 not tested on base PS5 by upstream. Requires your own Lossless.dll 3.2.2.0 at /data/ps5-lsfg/Lossless.dll. See official release notes.",
-      "icon_key": "d11de27d2c8112467a6673af6c0fe978341278ae78213246af47f17fa9b71e74",
+      "icon_key": "07fbf6e61b91ec687e89b121325ee55a1e5e6ac8cadbceef7566e3c54caba536",
       "icon_source": "custom"
     },
     {
