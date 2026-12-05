@@ -1,8 +1,7 @@
 {
   "warnings": [
     "omnipad: no matching release asset",
-    "lz4-compression: no matching release asset",
-    "anypad: The read operation timed out"
+    "lz4-compression: no matching release asset"
   ],
   "icons": {
     "kraken-mount": {
@@ -35,7 +34,7 @@
     },
     "anypad": {
       "type": "upstream",
-      "url": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/raw/branch/main/assets/icon0.png"
+      "url": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/raw/branch/main/assets/logo.png"
     },
     "lpz-framegen": {
       "type": "custom",
