@@ -78,25 +78,12 @@
     "prerelease": false
   },
   {
-    "id": "ps5-mvfg-base",
-    "repo": "Swordpdf/ps5-mvfg",
-    "name": "PS5 MVFG Base PS5",
-    "pattern": "^baseps5\\.elf$",
-    "prerelease": false
-  },
-  {
-    "id": "ps5-mvfg-auto-baseps5",
-    "repo": "Swordpdf/ps5-mvfg",
-    "name": "PS5 MVFG Auto Base PS5",
-    "pattern": "^auto-baseps5\\.elf$",
-    "prerelease": false
-  },
-  {
     "id": "ps5-mvfg-auto-mvfg120",
     "repo": "Swordpdf/ps5-mvfg",
-    "name": "PS5 MVFG Auto PS5 Pro",
+    "name": "PS5 MVFG Auto (PS5 / Pro)",
     "pattern": "^auto-mvfg120\\.elf$",
-    "prerelease": false
+    "prerelease": false,
+    "description": "Auto-launcher. Unified PS5 / Slim / Pro build, 60/120 Hz modes. Final v0.9 not tested on base PS5 by upstream. Requires your own Lossless.dll 3.2.2.0 at /data/ps5-lsfg/Lossless.dll. See official release notes."
   },
   {
     "id": "ps5-mvfg-fwprobe",
@@ -106,18 +93,12 @@
     "prerelease": false
   },
   {
-    "id": "ps5-mvfg-lsfg60",
-    "repo": "Swordpdf/ps5-mvfg",
-    "name": "PS5 MVFG LSFG60 PS5 Pro",
-    "pattern": "^lsfg60\\.elf$",
-    "prerelease": false
-  },
-  {
     "id": "ps5-mvfg-mvfg120",
     "repo": "Swordpdf/ps5-mvfg",
-    "name": "PS5 MVFG 120 PS5 Pro",
+    "name": "PS5 MVFG (PS5 / Pro)",
     "pattern": "^mvfg120\\.elf$",
-    "prerelease": false
+    "prerelease": false,
+    "description": "Single launch. Unified PS5 / Slim / Pro build, 60/120 Hz modes. Final v0.9 not tested on base PS5 by upstream. Requires your own Lossless.dll 3.2.2.0 at /data/ps5-lsfg/Lossless.dll. See official release notes."
   },
   {
     "id": "gtavi-unlockfps",
