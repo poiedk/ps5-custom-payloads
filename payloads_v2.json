@@ -139,7 +139,7 @@
     },
     {
       "id": "ps5-mvfg-auto-mvfg120",
-      "name": "PS5 MVFG Auto (PS5 / Pro)",
+      "name": "PS5-MVFG Auto",
       "filename": "ps5-mvfg-auto-mvfg120.elf",
       "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
       "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
@@ -154,7 +154,7 @@
     },
     {
       "id": "ps5-mvfg-fwprobe",
-      "name": "PS5 MVFG FWProbe",
+      "name": "PS5-MVFG FWProbe",
       "filename": "ps5-mvfg-fwprobe.elf",
       "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
       "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
@@ -169,7 +169,7 @@
     },
     {
       "id": "ps5-mvfg-mvfg120",
-      "name": "PS5 MVFG (PS5 / Pro)",
+      "name": "PS5-MVFG Manual",
       "filename": "ps5-mvfg-mvfg120.elf",
       "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
       "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
