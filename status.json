@@ -1,8 +1,7 @@
 {
   "warnings": [
     "omnipad: no matching release asset",
-    "lz4-compression: no matching release asset",
-    "anypad: <urlopen error [Errno 101] Network is unreachable>"
+    "lz4-compression: no matching release asset"
   ],
   "icons": {
     "kraken-mount": {
@@ -34,8 +33,8 @@
       "url": "https://raw.githubusercontent.com/StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher/main/media/brand/logo.png"
     },
     "anypad": {
-      "type": "retained",
-      "reason": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "type": "upstream",
+      "url": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/raw/branch/main/assets/logo.png"
     },
     "lpz-framegen": {
       "type": "custom",

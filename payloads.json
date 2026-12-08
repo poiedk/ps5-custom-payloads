@@ -117,7 +117,7 @@
     "source": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/releases",
     "description": "Verify firmware compatibility before use.",
     "icon_key": "51a9d9db433222d2d21d1d4100d2b37261a0415f36d39f783cc31baf5d8c8227",
-    "icon_source": "retained"
+    "icon_source": "upstream"
   },
   {
     "id": "lpz-framegen",
