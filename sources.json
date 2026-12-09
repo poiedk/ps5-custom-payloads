@@ -113,5 +113,13 @@
     "name": "NASBridge",
     "pattern": "^NASBridge[-_]v?[0-9.]+\\.elf$",
     "prerelease": false
+  },
+  {
+    "id": "nexhen",
+    "repo": "ItsJokerZz/nexHEN",
+    "name": "nexHEN",
+    "pattern": "^nexHEN-PS5\\.elf$",
+    "prerelease": false,
+    "description": "PS5 Homebrew Enabler v1.00. Independently verified release ELF SHA-256 matches GitHub digest (2026-12-09). Do not autoload alongside another HEN; verify firmware and existing services before execution."
   }
 ]

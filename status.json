@@ -59,6 +59,10 @@
     "nasbridge": {
       "type": "upstream",
       "url": "https://raw.githubusercontent.com/J7mbo/nasbridge-ps5/main/app/sce_sys/icon0.png"
+    },
+    "nexhen": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/main/source/bootstrapper/assets/images/logo_sicon.png"
     }
   }
 }
