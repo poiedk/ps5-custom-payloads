@@ -271,6 +271,28 @@
         "Confirm firmware compatibility and CI"
       ],
       "review_note": "Owner explicitly requested catalog activation 2026-12-02; independent binary hash, security and hardware validation remain pending. Catalog listing only, no automatic execution authorized."
+    },
+    {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "repository": "https://github.com/ItsJokerZz/nexHEN",
+      "asset": "nexHEN-PS5.elf",
+      "asset_pattern": "^nexHEN-PS5\\.elf$",
+      "status": "review_no_go",
+      "enabled": false,
+      "upstream_sha256": null,
+      "independent_sha256": null,
+      "source_commit": null,
+      "firmware": "Developer claims PS5 with kernel exploit; release-specific 13.60 verification pending",
+      "risk_notes": [
+        "Privileged HEN with payload autoload and system services; conflicts with existing HEN require review",
+        "Exact release asset and source provenance not independently verified"
+      ],
+      "required_before_promotion": [
+        "Verify pinned release and source commit, upstream and independent SHA-256",
+        "Check duplicate catalogs, firmware compatibility, code and CI"
+      ],
+      "independent_report": "https://www.youtube.com/watch?v=C1juQzNdUkc"
     }
   ]
 }
