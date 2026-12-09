@@ -211,6 +211,21 @@
       "description": "Verify firmware compatibility before use.",
       "icon_key": "adb4a5b4aac3bfb0a639fd5c93079d427232e6c050aea96a4e7577d1b992f268",
       "icon_source": "upstream"
+    },
+    {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "filename": "nexhen.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "version": "v1.00",
+      "last_update": "2026-12-08",
+      "category": "Utilities & Tools",
+      "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "description": "PS5 Homebrew Enabler v1.00. Do not autoload alongside another HEN; review services/plugins and firmware compatibility before executing. Release SHA-256 published by upstream; independent binary verification pending.",
+      "icon_key": "98429b8aee9ab787c9932c750116134f7e46ca520fe5de5bf93011e62430e768",
+      "icon_source": "upstream"
     }
   ]
 }
