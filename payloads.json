@@ -220,7 +220,7 @@
     "category": "Utilities & Tools",
     "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0",
     "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-    "description": "PS5 Homebrew Enabler v1.00. Do not autoload alongside another HEN; review services/plugins and firmware compatibility before executing. Release SHA-256 published by upstream; independent binary verification pending.",
+    "description": "PS5 Homebrew Enabler v1.00. Independently verified release ELF SHA-256 matches GitHub digest (2026-12-09). Do not autoload alongside another HEN; verify firmware and existing services before execution.",
     "icon_key": "98429b8aee9ab787c9932c750116134f7e46ca520fe5de5bf93011e62430e768",
     "icon_source": "upstream"
   }
