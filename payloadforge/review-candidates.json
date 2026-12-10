@@ -293,6 +293,30 @@
         "Check duplicate catalogs, firmware compatibility, code and CI"
       ],
       "independent_report": "https://www.youtube.com/watch?v=C1juQzNdUkc"
+    },
+    {
+      "id": "patchdl",
+      "name": "PatchDL",
+      "repository": "https://github.com/knutwurst/ps5-patchdl",
+      "release": "https://github.com/knutwurst/ps5-patchdl/releases/tag/v0.3.14",
+      "asset": "patchdl_0.3.14.elf",
+      "asset_pattern": "^patchdl_[0-9]+\\.[0-9]+\\.[0-9]+\\.elf$",
+      "status": "review_no_go",
+      "enabled": false,
+      "upstream_sha256": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
+      "independent_sha256": null,
+      "source_commit": null,
+      "firmware": "1.00–13.60; upstream reports testing 11.60 and 13.60",
+      "risk_notes": [
+        "Uses public DNS for update discovery; review interaction with system-update blocking",
+        "Installs official game updates; downgrade may remove installed game",
+        "Release page asset list did not load"
+      ],
+      "required_before_promotion": [
+        "Verify full tagged commit (short 6d24a3e), developer provenance, source audit and independent reports",
+        "Retrieve exact ELF and independently verify SHA-256",
+        "Validate CI before promotion"
+      ]
     }
   ]
 }
