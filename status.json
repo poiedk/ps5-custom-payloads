@@ -1,7 +1,8 @@
 {
   "warnings": [
     "omnipad: no matching release asset",
-    "lz4-compression: no matching release asset"
+    "lz4-compression: no matching release asset",
+    "gtavi-unlockfps: unexpected download URL"
   ],
   "icons": {
     "kraken-mount": {
