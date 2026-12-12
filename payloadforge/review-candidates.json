@@ -304,8 +304,8 @@
       "upstream_sha256": "3260b14daeca060d00129341b7681b18519376a9a683fef974efe4e0dfe15466",
       "independent_sha256": null,
       "source_commit": "ff3cb7c5669f6bede05ed48593da4553243c6c1b",
-      "status": "review_pending",
-      "enabled": false,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
       "firmware": "13.60 upstream tested; 13.00 unverified",
       "risk_notes": [
         "Independent ELF hash and source audit pending",
@@ -322,8 +322,8 @@
       "upstream_sha256": "1c6cda35007316247d59968f17f5a751053471a0fa03665a6d339e48a0146800",
       "independent_sha256": null,
       "source_commit": "ff3cb7c5669f6bede05ed48593da4553243c6c1b",
-      "status": "review_pending",
-      "enabled": false,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
       "firmware": "13.60 upstream tested; 13.00 unverified",
       "risk_notes": [
         "Independent ELF hash and source audit pending",
