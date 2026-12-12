@@ -102,7 +102,7 @@
   },
   {
     "id": "gtavi-unlockfps",
-    "repo": "HSgod/ps5-fpsunlocker-gta6",
+    "repo": "HSgod/ViceTuner",
     "name": "ViceTuner",
     "pattern": "^ViceTuner(?:[_-]v?[0-9.]+)?\\.elf$",
     "prerelease": false
