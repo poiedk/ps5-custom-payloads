@@ -63,6 +63,14 @@
     "nexhen": {
       "type": "upstream",
       "url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/main/source/bootstrapper/assets/images/logo_sicon.png"
+    },
+    "patchdl": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png"
+    },
+    "haul": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/Dang3rZone/Haul/main/assets/icon0.png"
     }
   }
 }

@@ -226,6 +226,36 @@
       "description": "PS5 Homebrew Enabler v1.00. Independently verified release ELF SHA-256 matches GitHub digest (2026-12-09). Do not autoload alongside another HEN; verify firmware and existing services before execution.",
       "icon_key": "98429b8aee9ab787c9932c750116134f7e46ca520fe5de5bf93011e62430e768",
       "icon_source": "upstream"
+    },
+    {
+      "id": "patchdl",
+      "name": "PatchDL",
+      "filename": "patchdl.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
+      "version": "v0.3.15",
+      "last_update": "2026-12-10",
+      "category": "Utilities & Tools",
+      "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "description": "Official game update manager. Owner override; source audit pending.",
+      "icon_key": "c9866aa39a03052dfe406dbfbd7bfdf26c8e112032a60acebc26122069ea48a6",
+      "icon_source": "upstream"
+    },
+    {
+      "id": "haul",
+      "name": "Haul",
+      "filename": "haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.7.0/haul.elf",
+      "source_direct": "https://github.com/Dang3rZone/Haul/releases/download/v0.7.0/haul.elf",
+      "version": "v0.7.0",
+      "last_update": "2026-12-11",
+      "category": "Utilities & Tools",
+      "checksum": "cf939fdaab5f71f5fc3fdc942377dbedebbd1e1077aefc699f19a436cc570bc1",
+      "source": "https://github.com/Dang3rZone/Haul/releases",
+      "description": "Game storage and file manager. Public beta; tested upstream on 13.00, 13.60 unverified. No network authentication. Owner override pending verification.",
+      "icon_key": "7864bfebde61bc7ad5bc1ce6d3629a46196bb2e124fd6d91fd321f690e7ae074",
+      "icon_source": "upstream"
     }
   ]
 }
