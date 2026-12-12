@@ -1,8 +1,7 @@
 {
   "warnings": [
     "omnipad: no matching release asset",
-    "lz4-compression: no matching release asset",
-    "gtavi-unlockfps: unexpected download URL"
+    "lz4-compression: no matching release asset"
   ],
   "icons": {
     "kraken-mount": {
@@ -55,7 +54,7 @@
     },
     "gtavi-unlockfps": {
       "type": "upstream",
-      "url": "https://raw.githubusercontent.com/HSgod/ps5-fpsunlocker-gta6/main/assets/icon.png"
+      "url": "https://raw.githubusercontent.com/HSgod/ViceTuner/main/assets/icon.png"
     },
     "nasbridge": {
       "type": "upstream",
