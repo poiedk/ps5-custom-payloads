@@ -1,8 +1,7 @@
 {
   "warnings": [
     "omnipad: no matching release asset",
-    "lz4-compression: no matching release asset",
-    "gtavi-unlockfps: unexpected download URL"
+    "lz4-compression: no matching release asset"
   ],
   "icons": {
     "kraken-mount": {
@@ -55,7 +54,7 @@
     },
     "gtavi-unlockfps": {
       "type": "upstream",
-      "url": "https://raw.githubusercontent.com/HSgod/ps5-fpsunlocker-gta6/main/assets/icon.png"
+      "url": "https://raw.githubusercontent.com/HSgod/ViceTuner/main/assets/icon.png"
     },
     "nasbridge": {
       "type": "upstream",
@@ -64,6 +63,14 @@
     "nexhen": {
       "type": "upstream",
       "url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/main/source/bootstrapper/assets/images/logo_sicon.png"
+    },
+    "patchdl": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png"
+    },
+    "haul": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/Dang3rZone/Haul/main/assets/icon0.png"
     }
   }
 }

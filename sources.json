@@ -102,7 +102,7 @@
   },
   {
     "id": "gtavi-unlockfps",
-    "repo": "HSgod/ps5-fpsunlocker-gta6",
+    "repo": "HSgod/ViceTuner",
     "name": "ViceTuner",
     "pattern": "^ViceTuner(?:[_-]v?[0-9.]+)?\\.elf$",
     "prerelease": false
@@ -121,5 +121,21 @@
     "pattern": "^nexHEN-PS5\\.elf$",
     "prerelease": false,
     "description": "PS5 Homebrew Enabler v1.00. Independently verified release ELF SHA-256 matches GitHub digest (2026-12-09). Do not autoload alongside another HEN; verify firmware and existing services before execution."
+  },
+  {
+    "id": "patchdl",
+    "repo": "knutwurst/ps5-patchdl",
+    "name": "PatchDL",
+    "pattern": "^patchdl_[0-9]+\\.[0-9]+\\.[0-9]+\\.elf$",
+    "prerelease": false,
+    "description": "Official game update manager. Owner override; source audit pending."
+  },
+  {
+    "id": "haul",
+    "repo": "Dang3rZone/Haul",
+    "name": "Haul",
+    "pattern": "^haul\\.elf$",
+    "prerelease": false,
+    "description": "Game storage and file manager. Public beta; tested upstream on 13.00, 13.60 unverified. No network authentication. Owner override pending verification."
   }
 ]
