@@ -293,6 +293,42 @@
         "Check duplicate catalogs, firmware compatibility, code and CI"
       ],
       "independent_report": "https://www.youtube.com/watch?v=C1juQzNdUkc"
+    },
+    {
+      "id": "ps5-twitch-ng",
+      "name": "PS5 Twitch NG",
+      "repository": "https://github.com/Tenno6/ps5-twitch-ng",
+      "release": "https://github.com/Tenno6/ps5-twitch-ng/releases/tag/v7.3.0",
+      "asset": "twitch-ng.elf",
+      "asset_pattern": "^twitch-ng\\.elf$",
+      "upstream_sha256": "3260b14daeca060d00129341b7681b18519376a9a683fef974efe4e0dfe15466",
+      "independent_sha256": null,
+      "source_commit": "ff3cb7c5669f6bede05ed48593da4553243c6c1b",
+      "status": "review_pending",
+      "enabled": false,
+      "firmware": "13.60 upstream tested; 13.00 unverified",
+      "risk_notes": [
+        "Independent ELF hash and source audit pending",
+        "Stream keys and login credentials handled by payload; review storage and web UI access controls"
+      ]
+    },
+    {
+      "id": "ps5-twitch-ng-nopreview",
+      "name": "PS5 Twitch NG (No Preview)",
+      "repository": "https://github.com/Tenno6/ps5-twitch-ng",
+      "release": "https://github.com/Tenno6/ps5-twitch-ng/releases/tag/v7.3.0",
+      "asset": "twitch-ng-nopreview.elf",
+      "asset_pattern": "^twitch-ng-nopreview\\.elf$",
+      "upstream_sha256": "1c6cda35007316247d59968f17f5a751053471a0fa03665a6d339e48a0146800",
+      "independent_sha256": null,
+      "source_commit": "ff3cb7c5669f6bede05ed48593da4553243c6c1b",
+      "status": "review_pending",
+      "enabled": false,
+      "firmware": "13.60 upstream tested; 13.00 unverified",
+      "risk_notes": [
+        "Independent ELF hash and source audit pending",
+        "Stream keys and login credentials handled by payload; review storage and web UI access controls"
+      ]
     }
   ]
 }
