@@ -253,5 +253,35 @@
     "description": "Game storage and file manager. Public beta; tested upstream on 13.00, 13.60 unverified. No network authentication. Owner override pending verification.",
     "icon_key": "7864bfebde61bc7ad5bc1ce6d3629a46196bb2e124fd6d91fd321f690e7ae074",
     "icon_source": "upstream"
+  },
+  {
+    "id": "ps5-twitch-ng",
+    "name": "PS5 Twitch NG",
+    "filename": "ps5-twitch-ng.elf",
+    "url": "https://github.com/Tenno6/ps5-twitch-ng/releases/download/v7.3.0/twitch-ng.elf",
+    "source_direct": "https://github.com/Tenno6/ps5-twitch-ng/releases/download/v7.3.0/twitch-ng.elf",
+    "version": "v7.3.0",
+    "last_update": "2026-12-10",
+    "category": "Utilities & Tools",
+    "checksum": "3260b14daeca060d00129341b7681b18519376a9a683fef974efe4e0dfe15466",
+    "source": "https://github.com/Tenno6/ps5-twitch-ng/releases",
+    "description": "Console livestreaming via Web UI. Upstream tested 13.60; 13.00 unverified. Owner override; independent hash and security audit pending.",
+    "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
+    "icon_source": "custom"
+  },
+  {
+    "id": "ps5-twitch-ng-nopreview",
+    "name": "PS5 Twitch NG (No Preview)",
+    "filename": "ps5-twitch-ng-nopreview.elf",
+    "url": "https://github.com/Tenno6/ps5-twitch-ng/releases/download/v7.3.0/twitch-ng-nopreview.elf",
+    "source_direct": "https://github.com/Tenno6/ps5-twitch-ng/releases/download/v7.3.0/twitch-ng-nopreview.elf",
+    "version": "v7.3.0",
+    "last_update": "2026-12-10",
+    "category": "Utilities & Tools",
+    "checksum": "1c6cda35007316247d59968f17f5a751053471a0fa03665a6d339e48a0146800",
+    "source": "https://github.com/Tenno6/ps5-twitch-ng/releases",
+    "description": "Console livestreaming via Web UI. Upstream tested 13.60; 13.00 unverified. Owner override; independent hash and security audit pending.",
+    "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
+    "icon_source": "custom"
   }
 ]

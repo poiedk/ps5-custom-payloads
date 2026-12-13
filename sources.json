@@ -137,5 +137,21 @@
     "pattern": "^haul\\.elf$",
     "prerelease": false,
     "description": "Game storage and file manager. Public beta; tested upstream on 13.00, 13.60 unverified. No network authentication. Owner override pending verification."
+  },
+  {
+    "id": "ps5-twitch-ng",
+    "name": "PS5 Twitch NG",
+    "repo": "Tenno6/ps5-twitch-ng",
+    "pattern": "^twitch-ng\\.elf$",
+    "prerelease": false,
+    "description": "Console livestreaming via Web UI. Upstream tested 13.60; 13.00 unverified. Owner override; independent hash and security audit pending."
+  },
+  {
+    "id": "ps5-twitch-ng-nopreview",
+    "name": "PS5 Twitch NG (No Preview)",
+    "repo": "Tenno6/ps5-twitch-ng",
+    "pattern": "^twitch-ng-nopreview\\.elf$",
+    "prerelease": false,
+    "description": "Console livestreaming via Web UI. Upstream tested 13.60; 13.00 unverified. Owner override; independent hash and security audit pending."
   }
 ]
