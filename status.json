@@ -73,11 +73,11 @@
       "url": "https://raw.githubusercontent.com/Dang3rZone/Haul/main/assets/icon0.png"
     },
     "ps5-twitch-ng": {
-      "type": "custom",
+      "type": "retained",
       "reason": "no eligible upstream logo"
     },
     "ps5-twitch-ng-nopreview": {
-      "type": "custom",
+      "type": "retained",
       "reason": "no eligible upstream logo"
     }
   }
