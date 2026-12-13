@@ -329,6 +329,38 @@
         "Independent ELF hash and source audit pending",
         "Stream keys and login credentials handled by payload; review storage and web UI access controls"
       ]
+    },
+    {
+      "id": "anypad-english",
+      "name": "AnyPad PS5 English",
+      "repository": "https://github.com/S-Mohammad-A/AnyPad-PS5-English",
+      "release": "https://github.com/S-Mohammad-A/AnyPad-PS5-English/releases/tag/AnyPad",
+      "asset": "AnyPad-PS5-0.5.5-beta.elf",
+      "asset_pattern": "^AnyPad-PS5-[0-9]+\\.[0-9]+\\.[0-9]+-beta\\.elf$",
+      "upstream_sha256": "0947a56630c54d763a5999eb6e89c3382e3ecf0234d782b2956418c1f6f87677",
+      "independent_sha256": null,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
+      "risk_notes": [
+        "English fork; upstream warns pairing may disrupt original DualSense. Do not run alongside other controller payloads.",
+        "Independent hash and source audit pending"
+      ]
+    },
+    {
+      "id": "anyace",
+      "name": "AnyACE PS5",
+      "repository": "https://github.com/blitzaceking-ux/AnyACE-PS5",
+      "release": "https://github.com/blitzaceking-ux/AnyACE-PS5/releases/tag/v0.9.3-beta",
+      "asset": "AnyACE-PS5-0.9.3-beta.elf",
+      "asset_pattern": "^AnyACE-PS5-[0-9]+\\.[0-9]+\\.[0-9]+-beta\\.elf$",
+      "upstream_sha256": "bdfe6133be9bba4d85d5ed4763874fa1a6b7c1982c6f6379919be3e29b6c6207",
+      "independent_sha256": null,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
+      "risk_notes": [
+        "Controller fork with USB and Bluetooth support. Do not run alongside OmniPad or AnyPad; shared state.",
+        "Independent hash and source audit pending"
+      ]
     }
   ]
 }

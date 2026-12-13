@@ -79,6 +79,14 @@
     "ps5-twitch-ng-nopreview": {
       "type": "retained",
       "reason": "no eligible upstream logo"
+    },
+    "anypad-english": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/S-Mohammad-A/AnyPad-PS5-English/main/assets/logo.png"
+    },
+    "anyace": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/blitzaceking-ux/AnyACE-PS5/main/assets/logo.png"
     }
   }
 }
