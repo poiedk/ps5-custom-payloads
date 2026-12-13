@@ -62,7 +62,7 @@
     },
     "nexhen": {
       "type": "upstream",
-      "url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/main/source/bootstrapper/assets/images/logo_sicon.png"
+      "url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/release/source/bootstrapper/assets/images/logo_sicon.png"
     },
     "patchdl": {
       "type": "upstream",
