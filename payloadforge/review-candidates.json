@@ -339,8 +339,8 @@
       "asset_pattern": "^AnyPad-PS5-[0-9]+\\.[0-9]+\\.[0-9]+-beta\\.elf$",
       "upstream_sha256": "0947a56630c54d763a5999eb6e89c3382e3ecf0234d782b2956418c1f6f87677",
       "independent_sha256": null,
-      "status": "owner_override_pending_verification",
-      "enabled": true,
+      "status": "owner_removed",
+      "enabled": false,
       "risk_notes": [
         "English fork; upstream warns pairing may disrupt original DualSense. Do not run alongside other controller payloads.",
         "Independent hash and source audit pending"
