@@ -32,10 +32,6 @@
       "type": "upstream",
       "url": "https://raw.githubusercontent.com/StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher/main/media/brand/logo.png"
     },
-    "anypad": {
-      "type": "upstream",
-      "url": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/raw/branch/main/assets/logo.png"
-    },
     "lpz-framegen": {
       "type": "custom",
       "reason": "no eligible upstream logo"
@@ -79,10 +75,6 @@
     "ps5-twitch-ng-nopreview": {
       "type": "retained",
       "reason": "no eligible upstream logo"
-    },
-    "anypad-english": {
-      "type": "upstream",
-      "url": "https://raw.githubusercontent.com/S-Mohammad-A/AnyPad-PS5-English/main/assets/logo.png"
     },
     "anyace": {
       "type": "upstream",

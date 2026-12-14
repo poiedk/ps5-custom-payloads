@@ -105,21 +105,6 @@
     "icon_source": "upstream"
   },
   {
-    "id": "anypad",
-    "name": "AnyPad",
-    "filename": "anypad.elf",
-    "url": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/releases/download/v0.9.5-beta/AnyPad-PS5-0.9.5-beta.elf",
-    "source_direct": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/releases/download/v0.9.5-beta/AnyPad-PS5-0.9.5-beta.elf",
-    "version": "v0.9.5-beta",
-    "last_update": "2026-10-14",
-    "category": "Utilities & Tools",
-    "checksum": "08ebdc013810d2a54f879ac3033a969c62280dccfc2a1ea4a04b161b891db816",
-    "source": "https://codeberg.org/elmonomalva0/Any-Pad-ps5/releases",
-    "description": "Verify firmware compatibility before use.",
-    "icon_key": "51a9d9db433222d2d21d1d4100d2b37261a0415f36d39f783cc31baf5d8c8227",
-    "icon_source": "upstream"
-  },
-  {
     "id": "lpz-framegen",
     "name": "LPZ Framegen",
     "filename": "lpz-framegen.elf",
@@ -283,21 +268,6 @@
     "description": "Console livestreaming via Web UI. Upstream tested 13.60; 13.00 unverified. Owner override; independent hash and security audit pending.",
     "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
     "icon_source": "retained"
-  },
-  {
-    "id": "anypad-english",
-    "name": "AnyPad PS5 English",
-    "filename": "anypad-english.elf",
-    "url": "https://github.com/S-Mohammad-A/AnyPad-PS5-English/releases/download/AnyPad/AnyPad-PS5-0.5.5-beta.elf",
-    "source_direct": "https://github.com/S-Mohammad-A/AnyPad-PS5-English/releases/download/AnyPad/AnyPad-PS5-0.5.5-beta.elf",
-    "version": "AnyPad",
-    "last_update": "2026-10-04",
-    "category": "Utilities & Tools",
-    "checksum": "0947a56630c54d763a5999eb6e89c3382e3ecf0234d782b2956418c1f6f87677",
-    "source": "https://github.com/S-Mohammad-A/AnyPad-PS5-English/releases",
-    "description": "English fork; upstream warns pairing may disrupt original DualSense. Do not run alongside other controller payloads.",
-    "icon_key": "51a9d9db433222d2d21d1d4100d2b37261a0415f36d39f783cc31baf5d8c8227",
-    "icon_source": "upstream"
   },
   {
     "id": "anyace",
