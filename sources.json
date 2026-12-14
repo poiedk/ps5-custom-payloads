@@ -169,5 +169,13 @@
     "pattern": "^AnyACE-PS5-[0-9]+\\.[0-9]+\\.[0-9]+-beta\\.elf$",
     "prerelease": true,
     "description": "Controller fork with USB and Bluetooth support. Do not run alongside OmniPad or AnyPad; shared state."
+  },
+  {
+    "id": "ps5-wireless-pads",
+    "name": "PS5 Wireless Pads",
+    "repo": "AngelLopezTorres/ps5-wireless-pads",
+    "pattern": "^PadBridge-PS5-[0-9]+\\.[0-9]+\\.[0-9]+-beta\\.elf$",
+    "prerelease": true,
+    "description": "PadBridge fork with experimental rest-mode survival and hot replacement. Host tests only; startup failures reported on 13.4 and 13.60. Do not run alongside PadBridge or other controller bridges."
   }
 ]
