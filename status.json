@@ -87,6 +87,10 @@
     "anyace": {
       "type": "upstream",
       "url": "https://raw.githubusercontent.com/blitzaceking-ux/AnyACE-PS5/main/assets/logo.png"
+    },
+    "ps5-wireless-pads": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/AngelLopezTorres/ps5-wireless-pads/main/assets/logo.png"
     }
   }
 }
