@@ -361,6 +361,22 @@
         "Controller fork with USB and Bluetooth support. Do not run alongside OmniPad or AnyPad; shared state.",
         "Independent hash and source audit pending"
       ]
+    },
+    {
+      "id": "ps5-wireless-pads",
+      "name": "PS5 Wireless Pads",
+      "repository": "https://github.com/AngelLopezTorres/ps5-wireless-pads",
+      "release": "https://github.com/AngelLopezTorres/ps5-wireless-pads/releases/tag/v0.2.0-beta",
+      "asset": "PadBridge-PS5-0.2.0-beta.elf",
+      "asset_pattern": "^PadBridge-PS5-[0-9]+\\.[0-9]+\\.[0-9]+-beta\\.elf$",
+      "upstream_sha256": "f289f701f641500bed31c0aad088ab9bbb5f7aee30a6ea8ad99c58b239fad21d",
+      "independent_sha256": null,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
+      "risk_notes": [
+        "PadBridge fork with experimental rest-mode survival and hot replacement. Host tests only; startup failures reported on 13.4 and 13.60. Do not run alongside PadBridge or other controller bridges.",
+        "Independent hash and source audit pending"
+      ]
     }
   ]
 }
