@@ -63,14 +63,6 @@
     "prerelease": true
   },
   {
-    "id": "anypad",
-    "repo": "elmonomalva0/Any-Pad-ps5",
-    "provider": "codeberg",
-    "name": "AnyPad",
-    "pattern": "AnyPad-PS5(?:-v?[0-9.]+(?:-beta[0-9.]*)?)?\\.elf",
-    "prerelease": true
-  },
-  {
     "id": "lpz-framegen",
     "repo": "Lilpez/LPZ-Framegen",
     "name": "LPZ Framegen",
@@ -153,14 +145,6 @@
     "pattern": "^twitch-ng-nopreview\\.elf$",
     "prerelease": false,
     "description": "Console livestreaming via Web UI. Upstream tested 13.60; 13.00 unverified. Owner override; independent hash and security audit pending."
-  },
-  {
-    "id": "anypad-english",
-    "name": "AnyPad PS5 English",
-    "repo": "S-Mohammad-A/AnyPad-PS5-English",
-    "pattern": "^AnyPad-PS5-[0-9]+\\.[0-9]+\\.[0-9]+-beta\\.elf$",
-    "prerelease": true,
-    "description": "English fork; upstream warns pairing may disrupt original DualSense. Do not run alongside other controller payloads."
   },
   {
     "id": "anyace",
