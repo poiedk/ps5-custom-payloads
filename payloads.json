@@ -298,5 +298,20 @@
     "description": "PadBridge fork with experimental rest-mode survival and hot replacement. Host tests only; startup failures reported on 13.4 and 13.60. Do not run alongside PadBridge or other controller bridges.",
     "icon_key": "c469e4b2cea0e51042061a5d21d6c4f0742b5d1ff4f019a46a12764bcb451648",
     "icon_source": "upstream"
+  },
+  {
+    "id": "naspkg",
+    "name": "NASPkg",
+    "filename": "naspkg.elf",
+    "url": "https://github.com/shamo316/NASPkg/releases/download/v0.9/naspkg-v0.9.elf",
+    "source_direct": "https://github.com/shamo316/NASPkg/releases/download/v0.9/naspkg-v0.9.elf",
+    "version": "v0.9",
+    "last_update": "2026-12-15",
+    "category": "Utilities & Tools",
+    "checksum": "1315697a5976ca6962f27c17deb6955278bfb6f1419f802b18e746df0f2074a0",
+    "source": "https://github.com/shamo316/NASPkg/releases",
+    "description": "NAS package manager; Web UI port 3333, unauthenticated FTP port 2121 in v0.9. Firmware 13.00 compatibility and independent security audit pending. LAN only.",
+    "icon_key": "f61369c4251d2d082993deaa5f2e300fdc034a4561a6c193a10c76c2e74c8af3",
+    "icon_source": "upstream"
   }
 ]

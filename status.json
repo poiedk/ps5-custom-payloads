@@ -83,6 +83,10 @@
     "ps5-wireless-pads": {
       "type": "upstream",
       "url": "https://raw.githubusercontent.com/AngelLopezTorres/ps5-wireless-pads/main/assets/logo.png"
+    },
+    "naspkg": {
+      "type": "upstream",
+      "url": "https://raw.githubusercontent.com/shamo316/NASPkg/main/assets/icon0.png"
     }
   }
 }
