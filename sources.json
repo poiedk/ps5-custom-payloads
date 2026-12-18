@@ -161,5 +161,13 @@
     "pattern": "^PadBridge-PS5-[0-9]+\\.[0-9]+\\.[0-9]+-beta\\.elf$",
     "prerelease": true,
     "description": "PadBridge fork with experimental rest-mode survival and hot replacement. Host tests only; startup failures reported on 13.4 and 13.60. Do not run alongside PadBridge or other controller bridges."
+  },
+  {
+    "id": "naspkg",
+    "name": "NASPkg",
+    "repo": "shamo316/NASPkg",
+    "pattern": "^naspkg-v[0-9]+\\.[0-9]+(?:\\.[0-9]+)?\\.elf$",
+    "prerelease": false,
+    "description": "NAS package manager; Web UI port 3333, unauthenticated FTP port 2121 in v0.9. Firmware 13.00 compatibility and independent security audit pending. LAN only."
   }
 ]
