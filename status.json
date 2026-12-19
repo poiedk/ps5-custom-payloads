@@ -1,7 +1,10 @@
 {
   "warnings": [
     "omnipad: no matching release asset",
-    "lz4-compression: no matching release asset"
+    "lz4-compression: no matching release asset",
+    "ps5-mvfg-auto-mvfg120: unexpected download URL",
+    "ps5-mvfg-fwprobe: unexpected download URL",
+    "ps5-mvfg-mvfg120: unexpected download URL"
   ],
   "icons": {
     "kraken-mount": {
