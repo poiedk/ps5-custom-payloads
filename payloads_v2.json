@@ -254,8 +254,8 @@
       "checksum": "488237b15c70172a94d7ba4ce399fa888016835af6587c036cd5281fe4d23f5e",
       "source": "https://github.com/Tenno6/ps5-twitch-ng/releases",
       "description": "Console livestreaming via Web UI. Upstream tested 13.60; 13.00 unverified. Owner override; independent hash and security audit pending.",
-      "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
-      "icon_source": "retained"
+      "icon_key": "a72caa5e3aa7aae0611f5a43db7d95abb352a15b2cbdedf5454873409bde2e12",
+      "icon_source": "custom"
     },
     {
       "id": "ps5-twitch-ng-nopreview",
@@ -269,8 +269,8 @@
       "checksum": "640ab77707f81288408ce46fc3701c66c138b8c70f0a34dab87ac8a495514fd6",
       "source": "https://github.com/Tenno6/ps5-twitch-ng/releases",
       "description": "Console livestreaming via Web UI. Upstream tested 13.60; 13.00 unverified. Owner override; independent hash and security audit pending.",
-      "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
-      "icon_source": "retained"
+      "icon_key": "dff48ae3c5ff85aa349a630b90f74156164f7ac8c6b5645caee0ca27801ff2cf",
+      "icon_source": "custom"
     },
     {
       "id": "anyace",
@@ -329,8 +329,8 @@
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "source": "https://github.com/Swordpdf/ps5-fgng/releases",
       "description": "MOTION and FSR3.1. PS5 / Pro; AUTO 30 to 60 on base PS5. Firmware 13.00 not independently verified. Remove PS5-MVFG from autoload and restart before use. Do not run with FGNG LSFG4.",
-      "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
-      "icon_source": "retained"
+      "icon_key": "fc2b4997e0b28c0cc57976d37b689c61bf6f15006ab32cd2fc45315f808cc40b",
+      "icon_source": "custom"
     },
     {
       "id": "ps5-fgng-lsfg4",
@@ -344,8 +344,8 @@
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "source": "https://github.com/Swordpdf/ps5-fgng/releases",
       "description": "LSFG 4.0 requires 4K output and a privately generated lsfg4.ngp from your own Lossless.dll 3.3.0.0. Without pack behaves as Standard. Firmware 13.00 not independently verified. Do not run with Standard or PS5-MVFG.",
-      "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
-      "icon_source": "retained"
+      "icon_key": "48bdee5b815f7850222df33cdaa1ea04afc6a895e09b7c1b17deee949f2fb8fc",
+      "icon_source": "custom"
     }
   ]
 }

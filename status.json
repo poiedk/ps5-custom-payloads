@@ -72,11 +72,11 @@
       "url": "https://raw.githubusercontent.com/Dang3rZone/Haul/main/assets/icon0.png"
     },
     "ps5-twitch-ng": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     },
     "ps5-twitch-ng-nopreview": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     },
     "anyace": {
@@ -92,11 +92,11 @@
       "url": "https://raw.githubusercontent.com/shamo316/NASPkg/main/assets/icon0.png"
     },
     "ps5-fgng": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     },
     "ps5-fgng-lsfg4": {
-      "type": "retained",
+      "type": "custom",
       "reason": "no eligible upstream logo"
     }
   }
