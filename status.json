@@ -90,6 +90,14 @@
     "naspkg": {
       "type": "upstream",
       "url": "https://raw.githubusercontent.com/shamo316/NASPkg/main/assets/icon0.png"
+    },
+    "ps5-fgng": {
+      "type": "custom",
+      "reason": "no eligible upstream logo"
+    },
+    "ps5-fgng-lsfg4": {
+      "type": "custom",
+      "reason": "no eligible upstream logo"
     }
   }
 }
