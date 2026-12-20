@@ -168,10 +168,7 @@ def build_icons(results,sources,previous=None,previous_icons=None):
             old=previous.get(s['id'],{})
             old_data=previous_icons.get(old.get('icon_key'))
             approved=approved_custom(s)
-            # Preserve the already published image until a reviewed custom asset
-            # is committed. Never replace a previously official icon on a
-            # temporary upstream lookup failure.
-            retain_first=(old.get('icon_source') in ('upstream','retained'))
+            # Reviewed custom assets supersede retained fallbacks when upstream is unavailable.
             def retained_image():
                 if not isinstance(old_data,str) or not old_data.startswith('data:image/png;base64,'):
                     return None
@@ -182,10 +179,7 @@ def build_icons(results,sources,previous=None,previous_icons=None):
                 except Exception:
                     return None
             retained=retained_image()
-            if retain_first and retained is not None:
-                im=retained
-                report[s['id']]={'type':'retained','reason':str(e)}
-            elif approved is not None:
+            if approved is not None:
                 im=approved
                 report[s['id']]={'type':'custom','reason':str(e)}
             elif retained is not None:
