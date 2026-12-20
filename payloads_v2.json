@@ -330,7 +330,7 @@
       "source": "https://github.com/Swordpdf/ps5-fgng/releases",
       "description": "MOTION and FSR3.1. PS5 / Pro; AUTO 30 to 60 on base PS5. Firmware 13.00 not independently verified. Remove PS5-MVFG from autoload and restart before use. Do not run with FGNG LSFG4.",
       "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
-      "icon_source": "custom"
+      "icon_source": "retained"
     },
     {
       "id": "ps5-fgng-lsfg4",
@@ -345,7 +345,7 @@
       "source": "https://github.com/Swordpdf/ps5-fgng/releases",
       "description": "LSFG 4.0 requires 4K output and a privately generated lsfg4.ngp from your own Lossless.dll 3.3.0.0. Without pack behaves as Standard. Firmware 13.00 not independently verified. Do not run with Standard or PS5-MVFG.",
       "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
-      "icon_source": "custom"
+      "icon_source": "retained"
     }
   ]
 }
