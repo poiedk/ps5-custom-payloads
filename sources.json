@@ -185,5 +185,13 @@
     "pattern": "^ps5-fg-ng-[0-9]+\\.[0-9]+\\.[0-9]+-lsfg4\\.elf$",
     "prerelease": false,
     "description": "LSFG 4.0 requires 4K output and a privately generated lsfg4.ngp from your own Lossless.dll 3.3.0.0. Without pack behaves as Standard. Firmware 13.00 not independently verified. Do not run with Standard or PS5-MVFG."
+  },
+  {
+    "id": "ps5-broadcast-ng",
+    "repo": "geodox/ps5-broadcast-ng",
+    "name": "PS5 Broadcast NG",
+    "pattern": "^ps5-broadcast-ng\\.elf$",
+    "prerelease": true,
+    "description": "Native livestreaming. Owner override; firmware 13.60 developer-reported, independent SHA-256 and security audit pending. Handles stream credentials; do not autoload."
   }
 ]
