@@ -385,8 +385,8 @@
       "release": "https://github.com/geodox/ps5-broadcast-ng/releases/tag/26.12.20c-beta",
       "asset": "ps5-broadcast-ng.elf",
       "asset_pattern": "^ps5-broadcast-ng\\.elf$",
-      "status": "review_no_go",
-      "enabled": false,
+      "status": "owner_override_pending_verification",
+      "enabled": true,
       "upstream_sha256": null,
       "independent_sha256": null,
       "source_commit": null,
@@ -401,7 +401,7 @@
         "Verify upstream digest and independently hash exact ELF bytes",
         "Audit credential handling, network endpoints, dependencies and catalog CI"
       ],
-      "review_note": "No duplicate found in main catalogs on 2026-12-21. Review only; no activation."
+      "review_note": "No duplicate found in main catalogs on 2026-12-21. Review only; no activation. Owner explicitly requested catalog activation on 2026-12-22; security verification remains pending."
     }
   ]
 }

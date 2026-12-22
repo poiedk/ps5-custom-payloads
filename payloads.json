@@ -343,5 +343,20 @@
     "description": "LSFG 4.0 requires 4K output and a privately generated lsfg4.ngp from your own Lossless.dll 3.3.0.0. Without pack behaves as Standard. Firmware 13.00 not independently verified. Do not run with Standard or PS5-MVFG.",
     "icon_key": "48bdee5b815f7850222df33cdaa1ea04afc6a895e09b7c1b17deee949f2fb8fc",
     "icon_source": "custom"
+  },
+  {
+    "id": "ps5-broadcast-ng",
+    "name": "PS5 Broadcast NG",
+    "filename": "ps5-broadcast-ng.elf",
+    "url": "https://github.com/geodox/ps5-broadcast-ng/releases/download/26.12.21a-beta/ps5-broadcast-ng.elf",
+    "source_direct": "https://github.com/geodox/ps5-broadcast-ng/releases/download/26.12.21a-beta/ps5-broadcast-ng.elf",
+    "version": "26.12.21a-beta",
+    "last_update": "2026-12-21",
+    "category": "Utilities & Tools",
+    "checksum": "1709ce895b81cb6cf9bfccc58a3f1eb2ee6a32160ac5ac26e80c8d7dd3833d43",
+    "source": "https://github.com/geodox/ps5-broadcast-ng/releases",
+    "description": "Native livestreaming. Owner override; firmware 13.60 developer-reported, independent SHA-256 and security audit pending. Handles stream credentials; do not autoload.",
+    "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
+    "icon_source": "custom"
   }
 ]
