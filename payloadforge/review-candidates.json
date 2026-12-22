@@ -377,6 +377,31 @@
         "PadBridge fork with experimental rest-mode survival and hot replacement. Host tests only; startup failures reported on 13.4 and 13.60. Do not run alongside PadBridge or other controller bridges.",
         "Independent hash and source audit pending"
       ]
+    },
+    {
+      "id": "ps5-broadcast-ng",
+      "name": "PS5 Broadcast NG",
+      "repository": "https://github.com/geodox/ps5-broadcast-ng",
+      "release": "https://github.com/geodox/ps5-broadcast-ng/releases/tag/26.12.20c-beta",
+      "asset": "ps5-broadcast-ng.elf",
+      "asset_pattern": "^ps5-broadcast-ng\\.elf$",
+      "status": "review_no_go",
+      "enabled": false,
+      "upstream_sha256": null,
+      "independent_sha256": null,
+      "source_commit": null,
+      "firmware": "13.60 developer-reported; independent validation pending",
+      "risk_notes": [
+        "Release page reports short commit 676252d; full commit and asset metadata not verified",
+        "OAuth tokens, stream keys, local web UI and ShellUI hooks require security review",
+        "Reddit announcement is developer-authored; independent testing insufficient"
+      ],
+      "required_before_promotion": [
+        "Verify repository age, full source commit and exact release asset",
+        "Verify upstream digest and independently hash exact ELF bytes",
+        "Audit credential handling, network endpoints, dependencies and catalog CI"
+      ],
+      "review_note": "No duplicate found in main catalogs on 2026-12-21. Review only; no activation."
     }
   ]
 }
