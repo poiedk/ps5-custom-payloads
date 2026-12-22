@@ -98,6 +98,10 @@
     "ps5-fgng-lsfg4": {
       "type": "custom",
       "reason": "no eligible upstream logo"
+    },
+    "ps5-broadcast-ng": {
+      "type": "custom",
+      "reason": "no eligible upstream logo"
     }
   }
 }
