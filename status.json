@@ -100,7 +100,7 @@
       "reason": "no eligible upstream logo"
     },
     "ps5-broadcast-ng": {
-      "type": "custom",
+      "type": "retained",
       "reason": "no eligible upstream logo"
     }
   }

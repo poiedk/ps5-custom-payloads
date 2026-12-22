@@ -357,6 +357,6 @@
     "source": "https://github.com/geodox/ps5-broadcast-ng/releases",
     "description": "Native livestreaming. Owner override; firmware 13.60 developer-reported, independent SHA-256 and security audit pending. Handles stream credentials; do not autoload.",
     "icon_key": "98fc5619aa2600a630994cbc6a8b005e4199699aa3992a43e4b290a2f8252b9c",
-    "icon_source": "custom"
+    "icon_source": "retained"
   }
 ]
