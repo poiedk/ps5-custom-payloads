@@ -90,7 +90,7 @@
       "source": "https://github.com/leedsy90/game-library-manager-ps5/releases",
       "description": "Verify firmware compatibility before use.",
       "icon_key": "9591c620b25998e5800df6326893cd9ad8790b917d1b308a1409ae814ac3583b",
-      "icon_source": "upstream"
+      "icon_source": "retained"
     },
     {
       "id": "ghosttoothapi",
@@ -209,23 +209,23 @@
       "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
       "source": "https://github.com/ItsJokerZz/nexHEN/releases",
       "description": "PS5 Homebrew Enabler v1.00. Independently verified release ELF SHA-256 matches GitHub digest (2026-12-09). Do not autoload alongside another HEN; verify firmware and existing services before execution.",
-      "icon_key": "98429b8aee9ab787c9932c750116134f7e46ca520fe5de5bf93011e62430e768",
+      "icon_key": "9a4b1e0ccffbb2c721fc262160273b2797802b08cd7b29ed5af74b2397b0c115",
       "icon_source": "upstream"
     },
     {
       "id": "patchdl",
       "name": "PatchDL",
       "filename": "patchdl.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
-      "version": "v0.3.19",
-      "last_update": "2026-12-26",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
+      "version": "v0.3.20",
+      "last_update": "2026-12-28",
       "category": "Utilities & Tools",
-      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
+      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
       "source": "https://github.com/knutwurst/ps5-patchdl/releases",
       "description": "Official game update manager. Owner override; source audit pending.",
       "icon_key": "c9866aa39a03052dfe406dbfbd7bfdf26c8e112032a60acebc26122069ea48a6",
-      "icon_source": "upstream"
+      "icon_source": "retained"
     },
     {
       "id": "haul",
@@ -306,12 +306,12 @@
       "id": "naspkg",
       "name": "NASPkg",
       "filename": "naspkg.elf",
-      "url": "https://github.com/shamo316/NASPkg/releases/download/v1.0/naspkg-v1.0.elf",
-      "source_direct": "https://github.com/shamo316/NASPkg/releases/download/v1.0/naspkg-v1.0.elf",
-      "version": "v1.0",
-      "last_update": "2026-12-25",
+      "url": "https://github.com/shamo316/NASPkg/releases/download/v1.1/naspkg-v1.1.elf",
+      "source_direct": "https://github.com/shamo316/NASPkg/releases/download/v1.1/naspkg-v1.1.elf",
+      "version": "v1.1",
+      "last_update": "2026-12-28",
       "category": "Utilities & Tools",
-      "checksum": "26cd906def93c38b891081c90e43695f0cd99b07f87e8e70b9a0e1fda5ec6591",
+      "checksum": "0b3505ae3c69c68c5d52d2eb0b5c37c5257b34427fdfeb40068a12df93cbf131",
       "source": "https://github.com/shamo316/NASPkg/releases",
       "description": "NAS package manager; Web UI port 3333, unauthenticated FTP port 2121 in v0.9. Firmware 13.00 compatibility and independent security audit pending. LAN only.",
       "icon_key": "f61369c4251d2d082993deaa5f2e300fdc034a4561a6c193a10c76c2e74c8af3",

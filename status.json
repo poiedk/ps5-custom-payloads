@@ -28,8 +28,8 @@
       "url": "https://raw.githubusercontent.com/jpemendonca/OmniPad-CE/main/assets/icon0.png"
     },
     "glm": {
-      "type": "upstream",
-      "url": "https://raw.githubusercontent.com/leedsy90/game-library-manager-ps5/main/source/tile/icon0.png"
+      "type": "retained",
+      "reason": "no eligible upstream logo"
     },
     "ghosttoothapi": {
       "type": "upstream",
@@ -61,11 +61,11 @@
     },
     "nexhen": {
       "type": "upstream",
-      "url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/release/source/bootstrapper/assets/images/logo_sicon.png"
+      "url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/release/source/bootstrapper/assets/images/icons/logo.png"
     },
     "patchdl": {
-      "type": "upstream",
-      "url": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/assets/icon0.png"
+      "type": "retained",
+      "reason": "no eligible upstream logo"
     },
     "haul": {
       "type": "upstream",
